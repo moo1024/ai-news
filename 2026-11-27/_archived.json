@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-11-27",
+  "브리핑페이지": "",
+  "정식아카이빙": [
+    {"id": "sessiongraph-ai-1e283d73", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "google-workspace-ai-agents-mcp-6f6a6b07", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "neuralnetworksanddeeplearning-com-14121610", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "v2-5-0-bf86ebd3", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "v2-6-0-d97a3cd9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "datasette-charts-68cfb35a", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "3n3b7htoy222n-121dc52f", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "inside-the-ai-training-data-market-gabe-42f8ff41", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "3n33rvdsius2a-8b879449", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "jack-despain-zhou-069f9444", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "video-trainium3-2d7f8b4f", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
+    {"id": "3n36v6pzzps25-a91a38a9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"}
+  ],
+  "전체수집건수": 107,
+  "메모": "노션 MCP(plugin:Notion:notion)가 인증 필요 상태라 노션 도구를 쓸 수 없음. 절차서 0단계에 따라 노션에는 아무것도 만들지 않고 중단. 대화형 세션에서 /mcp 재인증 후 bash daily.sh 2026-11-27 로 재실행 필요."
+}
