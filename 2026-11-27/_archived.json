@@ -1,20 +1,20 @@
 {
   "날짜": "2026-11-27",
-  "브리핑페이지": "",
+  "브리핑페이지": "https://app.notion.com/p/4263f6aa67a4812a995dea0fbf26e3d7",
   "정식아카이빙": [
-    {"id": "sessiongraph-ai-1e283d73", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "google-workspace-ai-agents-mcp-6f6a6b07", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "neuralnetworksanddeeplearning-com-14121610", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "v2-5-0-bf86ebd3", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "v2-6-0-d97a3cd9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "datasette-charts-68cfb35a", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n3b7htoy222n-121dc52f", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "inside-the-ai-training-data-market-gabe-42f8ff41", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n33rvdsius2a-8b879449", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "jack-despain-zhou-069f9444", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "video-trainium3-2d7f8b4f", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n36v6pzzps25-a91a38a9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"}
+    {"id": "sessiongraph-ai-1e283d73", "source_library": "https://app.notion.com/p/4263f6aa67a481a3a4a8c42ab16cb1c5", "서고": "https://app.notion.com/p/4263f6aa67a4819d9a62f3498f74fb96", "결과": "생성"},
+    {"id": "neuralnetworksanddeeplearning-com-14121610", "source_library": "https://app.notion.com/p/4263f6aa67a481fbb8d2ee36b2126876", "서고": "https://app.notion.com/p/4263f6aa67a481d9b196d6b541425cae", "결과": "생성"},
+    {"id": "2126119408997466389-138e1e18", "source_library": "https://app.notion.com/p/4263f6aa67a4816592b0c538509be077", "서고": "https://app.notion.com/p/4263f6aa67a48107a6c1f9f3646a8179", "결과": "생성"},
+    {"id": "v2-5-0-bf86ebd3", "source_library": "https://app.notion.com/p/4263f6aa67a481ef95e1c7ee05228d76", "서고": "https://app.notion.com/p/4263f6aa67a48151a97acae48a693f4b", "결과": "생성"},
+    {"id": "v2-6-0-d97a3cd9", "source_library": "https://app.notion.com/p/4263f6aa67a48177b7e7f7b00e22811b", "서고": "https://app.notion.com/p/4263f6aa67a481bdbfdfd6a23e08d45b", "결과": "생성"},
+    {"id": "datasette-charts-68cfb35a", "source_library": "https://app.notion.com/p/4263f6aa67a4817ca3c6c3c8c7d94b4b", "서고": "https://app.notion.com/p/4263f6aa67a48182b75df5fd0d58bfc2", "결과": "생성"},
+    {"id": "3n33rvdsius2a-8b879449", "source_library": "https://app.notion.com/p/4263f6aa67a481c5829ed5b3f2b3e81e", "서고": "https://app.notion.com/p/4263f6aa67a4814aa2d0d977abd951e8", "결과": "생성"},
+    {"id": "3n3b7htoy222n-121dc52f", "source_library": "https://app.notion.com/p/4263f6aa67a48136a96edd7067e71155", "서고": "https://app.notion.com/p/4263f6aa67a4816ba062c4bace1a9fcf", "결과": "생성"},
+    {"id": "inside-the-ai-training-data-market-gabe-42f8ff41", "source_library": "https://app.notion.com/p/4263f6aa67a4810895a1ed08021bb8d7", "서고": "https://app.notion.com/p/4263f6aa67a4812691b8f1ffdd0fae06", "결과": "생성"},
+    {"id": "jack-despain-zhou-069f9444", "source_library": "https://app.notion.com/p/4263f6aa67a481dea3ece88c239ffbf5", "서고": "https://app.notion.com/p/4263f6aa67a481c28a5dc4146753cf39", "결과": "생성"},
+    {"id": "3n36v6pzzps25-a91a38a9", "source_library": "https://app.notion.com/p/4263f6aa67a4817599fcd5614270486a", "서고": "https://app.notion.com/p/4263f6aa67a4815b95f5de33362869d7", "결과": "생성"},
+    {"id": "vibe-coding-open-source-music-firmware-a9ba0220", "source_library": "https://app.notion.com/p/4263f6aa67a481038d5ef33a3f6da057", "서고": "https://app.notion.com/p/4263f6aa67a48144b7f9d27fd3619b34", "결과": "생성"}
   ],
-  "전체수집건수": 107,
-  "메모": "노션 MCP(plugin:Notion:notion)가 인증 필요 상태라 노션 도구를 쓸 수 없음. 절차서 0단계에 따라 노션에는 아무것도 만들지 않고 중단. 대화형 세션에서 /mcp 재인증 후 bash daily.sh 2026-11-27 로 재실행 필요."
+  "전체수집건수": 96,
+  "메모": "11-28 실행은 노션 MCP 인증 실패로 중단됐고, 11-29 대화형 세션에서 재수집된 후보(12건)로 다시 처리함. 생성 전 URL 대조로 중복 0건 확인. 노션이 인라인 이미지를 받지 않아 원문 정본의 링크 안 이미지·blob 로고는 이름만 남김(각 페이지 끝에 표기). 수집 단계에서 잘린 원문 4건(X 스레드·Latent Space·The Verge·MCP v2.6.0 끝부분)은 접근상태 '일부 확인' 또는 본문 끝에 잘림 표기."
 }

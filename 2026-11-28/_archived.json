@@ -1,20 +1,20 @@
 {
   "날짜": "2026-11-28",
-  "브리핑페이지": "",
+  "브리핑페이지": "https://www.notion.so/4263f6aa67a481b48ecade62f829c095",
   "정식아카이빙": [
-    {"id": "inference-optimisation-skill-a70cae4c", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "opengame-9a2d9775", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "sessiongraph-ai-1e283d73", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "google-workspace-ai-agents-mcp-6f6a6b07", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "neuralnetworksanddeeplearning-com-14121610", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "v2-5-0-bf86ebd3", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "v2-6-0-d97a3cd9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n3dqyr6nnc2b-e075b3e2", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n3djifx6fk2b-1562c1e9", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "datasette-charts-68cfb35a", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "ainews-inside-the-exploding-coding-data-8850a83c", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"},
-    {"id": "3n3b7htoy222n-121dc52f", "source_library": "", "서고": "", "결과": "실패: 노션 MCP 인증 필요 — 0단계 인증 확인 실패로 중단"}
+    {"id": "opengame-9a2d9775", "source_library": "https://www.notion.so/4263f6aa67a48103a9b2ee72163545ca", "서고": "https://www.notion.so/4263f6aa67a48100a0ecef3d311f232a", "결과": "생성"},
+    {"id": "inference-optimisation-skill-a70cae4c", "source_library": "https://www.notion.so/4263f6aa67a48160967de60ec31fd39f", "서고": "https://www.notion.so/4263f6aa67a48107b858c451949029de", "결과": "생성"},
+    {"id": "100x-engineer-skill-8f4aa0de", "source_library": "https://www.notion.so/4263f6aa67a48197b43ae551ce68c8c6", "서고": "https://www.notion.so/4263f6aa67a481b6b8b9d132c8ec4657", "결과": "생성"},
+    {"id": "gmail-send-as-ending-cloudflare-email-ro-a13d283d", "source_library": "https://www.notion.so/4263f6aa67a481df93fbc9ca12e39b27", "서고": "https://www.notion.so/4263f6aa67a4818aa434e18bfa55fdc5", "결과": "생성"},
+    {"id": "malicious-gguf-models-hugging-face-a47ff2ec", "source_library": "https://www.notion.so/4263f6aa67a481faa8eee29304bee604", "서고": "https://www.notion.so/4263f6aa67a4815197a3e876c3ca9d2d", "결과": "생성"},
+    {"id": "code-driven-ai-illustrations-71c7aad5", "source_library": "https://www.notion.so/4263f6aa67a481729218c8eae29e9d2d", "서고": "https://www.notion.so/4263f6aa67a48156bf9cef950e8141fc", "결과": "생성"},
+    {"id": "3n3dqyr6nnc2b-e075b3e2", "source_library": "https://www.notion.so/4263f6aa67a4818b8e69d0f119038d75", "서고": "https://www.notion.so/4263f6aa67a4810eb97eec688f87a926", "결과": "생성"},
+    {"id": "3n3djifx6fk2b-1562c1e9", "source_library": "https://www.notion.so/4263f6aa67a48117b89ad7cbf32dc906", "서고": "https://www.notion.so/4263f6aa67a481689851f57a63f07a4c", "결과": "생성"},
+    {"id": "samsung-recompose-ai-camera-7a8cc6af", "source_library": "https://www.notion.so/4263f6aa67a481bc8221ea914e5b4c76", "서고": "https://www.notion.so/4263f6aa67a481608254ec82f71bc005", "결과": "생성"},
+    {"id": "ainews-inside-the-exploding-coding-data-8850a83c", "source_library": "https://www.notion.so/4263f6aa67a481a9938ce5c932ad2b6c", "서고": "https://www.notion.so/4263f6aa67a481d68023cde24250d450", "결과": "생성"},
+    {"id": "anthropic-denies-that-claude-is-trained-7441c59b", "source_library": "https://www.notion.so/4263f6aa67a48138b407e779884c2dab", "서고": "https://www.notion.so/4263f6aa67a481318877eb5730fb43c0", "결과": "생성"},
+    {"id": "openais-new-countersuit-accuses-apple-of-da0dc611", "source_library": "https://www.notion.so/4263f6aa67a4815a983cecd40c37443e", "서고": "https://www.notion.so/4263f6aa67a48179948cd7b7a788e3a7", "결과": "생성"}
   ],
-  "전체수집건수": 104,
-  "메모": "노션 MCP(plugin:Notion:notion)가 인증 필요 상태라 노션 도구를 쓸 수 없음. 절차서 0단계에 따라 노션에는 아무것도 만들지 않고 중단. 대화형 세션에서 /mcp 재인증 후 bash daily.sh 2026-11-28 로 재실행 필요. 2026-11-27 도 같은 이유로 미처리 상태."
+  "전체수집건수": 112,
+  "메모": "후보 12건 전건 2단계 생성(중복 0). 원문이 중간에 잘린 5건(opengame·100x·Gmail·GGUF·Latent Space)은 접근상태 '일부 확인'. 이전 실행은 노션 인증 실패로 중단됐고, 그 뒤 재수집으로 후보 구성이 바뀜."
 }

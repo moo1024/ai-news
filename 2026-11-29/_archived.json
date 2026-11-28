@@ -1,0 +1,12 @@
+{
+  "날짜": "2026-11-29",
+  "브리핑페이지": "https://www.notion.so/4263f6aa67a481d9bb8ae2149204b599",
+  "정식아카이빙": [
+    {"id": "sakana-ais-ceo-says-its-homegrown-models-3973f080", "source_library": "https://www.notion.so/4263f6aa67a4810c99d9d2bce04af80e", "서고": "https://www.notion.so/4263f6aa67a48148bfdff5686f5cd84b", "결과": "생성"},
+    {"id": "video-trainium3-2d7f8b4f", "source_library": "https://www.notion.so/4263f6aa67a4814c8410c1b9d1264701", "서고": "https://www.notion.so/4263f6aa67a481268debeee5da3bf150", "결과": "생성"},
+    {"id": "android-intelligence-create-my-widget-ge-cc2646aa", "source_library": "https://www.notion.so/4263f6aa67a48172a313f94014dde022", "서고": "https://www.notion.so/4263f6aa67a481b7ada5c07840a8cc6a", "결과": "생성"},
+    {"id": "ant-group-lingsante-3-1-flash-open-sourc-ae4039ef", "source_library": "https://www.notion.so/4263f6aa67a4819caa82d5a579957c33", "서고": "https://www.notion.so/4263f6aa67a4817ba188f021ecbff6d1", "결과": "생성"}
+  ],
+  "전체수집건수": 98,
+  "메모": "후보 4건(수집기가 4건만 선정) 전건 2단계 생성, 중복 0(ID 검색 + 원본 링크 SQL 대조). 원문이 중간에 잘린 2건(Trainium3·Verge)은 접근상태 '일부 확인'. Verge 원문은 수집본 앞부분의 사이트 메뉴·로그인 안내 영역을 빼고 기사 본문만 옮김. 브리핑 출처수 21."
+}
