@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-11-30",
+  "브리핑페이지": "https://www.notion.so/4283f6aa67a4813f862cccb48ed1dee1",
+  "정식아카이빙": [
+    {"id": "clipy-4e3134df", "source_library": "https://www.notion.so/4283f6aa67a48140a3f8d3ada880fcc2", "서고": "https://www.notion.so/4283f6aa67a48109be00d8004b513750", "결과": "생성"},
+    {"id": "boring-marketing-skills-e9a68a30", "source_library": "https://www.notion.so/4283f6aa67a4810e83dfeea31e6aeccc", "서고": "https://www.notion.so/4283f6aa67a481ac90c5e572d9726271", "결과": "생성"},
+    {"id": "why-i-cant-sell-you-a-eur1-email-inbox-bea0e4d1", "source_library": "https://www.notion.so/4283f6aa67a48170af85e64c2152380c", "서고": "https://www.notion.so/4283f6aa67a48125bd09df3e1293a617", "결과": "생성"},
+    {"id": "1890-319c1a17", "source_library": "https://www.notion.so/4283f6aa67a4812f8d58dc9b8a98bd07", "서고": "https://www.notion.so/4283f6aa67a4818c8ab5f5d3cf97e505", "결과": "생성"},
+    {"id": "2127127873802911864-f85e2047", "source_library": "https://www.notion.so/4283f6aa67a481c2ab12c3d42cf537b2", "서고": "https://www.notion.so/4283f6aa67a481cab280f09b3355ad58", "결과": "생성"},
+    {"id": "lennys-podcast-bac68c4c", "source_library": "https://www.notion.so/4283f6aa67a481e7b795d5994c202a30", "서고": "https://www.notion.so/4283f6aa67a4810f87bbf39179d838f5", "결과": "생성"},
+    {"id": "3n3i73xis3s2b-29e194a2", "source_library": "https://www.notion.so/4283f6aa67a481c0b58ddb512043d1a2", "서고": "https://www.notion.so/4283f6aa67a48159b70ce2721748185a", "결과": "생성"},
+    {"id": "sqlite-utils-845006a0", "source_library": "https://www.notion.so/4283f6aa67a48158a70bfda6d2ded8db", "서고": "https://www.notion.so/4283f6aa67a481569d32c92d4d27d17f", "결과": "생성"},
+    {"id": "3n3i7pxnsm22b-fec1133a", "source_library": "https://www.notion.so/4283f6aa67a4815e9029fc240c0440b9", "서고": "https://www.notion.so/4283f6aa67a481ba8e48cdbe81523c5a", "결과": "생성"},
+    {"id": "3n3iiglmupc2n-df85a5e6", "source_library": "https://www.notion.so/4283f6aa67a4816a863ee2db35ebabe8", "서고": "https://www.notion.so/4283f6aa67a48150b1bdca4ae3ff592d", "결과": "생성"},
+    {"id": "3n3hv72nknk2b-076cf120", "source_library": "https://www.notion.so/4283f6aa67a48187bd98f3adb27a5c4f", "서고": "https://www.notion.so/4283f6aa67a48129a5c3c9803f00a1cc", "결과": "생성"},
+    {"id": "jensen-huang-scheduled-to-testify-before-bb44245f", "source_library": "https://www.notion.so/4283f6aa67a4810fa07cec5a116d05f5", "서고": "https://www.notion.so/4283f6aa67a481d58989f4c66a8598d9", "결과": "생성"}
+  ],
+  "전체수집건수": 89,
+  "메모": "12건 전부 2단계 생성. clipy·jannis.io 원문은 수집기 본문이 중간에서 끊겨 접근상태 '일부 확인'으로 표시. clipy 원문은 노션 파서 제약(인라인 이미지 금지) 때문에 배지·스크린샷 이미지를 단독 블록·링크로 바꿔 넣음(본문 텍스트는 그대로). 수집 단계에서 Reddit 6곳·HN 코딩에이전트 RSS 실패."
+}
