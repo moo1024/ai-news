@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-02",
+  "브리핑페이지": "https://app.notion.com/p/4293f6aa67a4819584cbc1b965b37f53",
+  "정식아카이빙": [
+    {"id": "v2-1-334-33cf1593", "source_library": "https://app.notion.com/p/4293f6aa67a481a6944fe790063004df", "서고": "https://app.notion.com/p/4293f6aa67a481f0b44cf366000de0cc", "결과": "생성"},
+    {"id": "huashu-motion-b412447c", "source_library": "https://app.notion.com/p/4293f6aa67a4811f86c0d8d43092e85c", "서고": "https://app.notion.com/p/4293f6aa67a48186a99de59ad0269a34", "결과": "생성"},
+    {"id": "draftmux-raine-dev-053ffcd3", "source_library": "https://app.notion.com/p/4293f6aa67a481928db4d5217627d2fe", "서고": "https://app.notion.com/p/4293f6aa67a48198abecc2f7b0824d0a", "결과": "생성"},
+    {"id": "2127810443485851867-d8509cef", "source_library": "https://app.notion.com/p/4293f6aa67a48127a1bcccc982709706", "서고": "https://app.notion.com/p/4293f6aa67a4814fb35bc914b7e713d6", "결과": "생성"},
+    {"id": "claude-5-minute-prompt-cache-61444d91", "source_library": "https://app.notion.com/p/4293f6aa67a4815a9d8bfa3b9835178c", "서고": "https://app.notion.com/p/4293f6aa67a481b6a28ff8e2807e6973", "결과": "생성"},
+    {"id": "2127810446451421617-b9b8cc5c", "source_library": "https://app.notion.com/p/4293f6aa67a481208141e79c269f81c3", "서고": "https://app.notion.com/p/4293f6aa67a481b297a3dc06eb7bff61", "결과": "생성"},
+    {"id": "anthropic-suspended-us-in-the-most-criti-d8c1c57e", "source_library": "https://app.notion.com/p/4293f6aa67a4810a8ce4c405852d9551", "서고": "https://app.notion.com/p/4293f6aa67a481b1a33bf574aecdc188", "결과": "생성"},
+    {"id": "michael-caine-dead-2-1237237066-60ac92a8", "source_library": "https://app.notion.com/p/4293f6aa67a48147ae8cc3250a4679c7", "서고": "https://app.notion.com/p/4293f6aa67a481d5b1abcf16d1b9bd8a", "결과": "생성"},
+    {"id": "openai-aws-reinvent-2026-574d7386", "source_library": "https://app.notion.com/p/4293f6aa67a481e692f9ef97e26c7402", "서고": "https://app.notion.com/p/4293f6aa67a48128b1bcc7c0dd3e2113", "결과": "생성"},
+    {"id": "josh-dunsterville-5227694e", "source_library": "https://app.notion.com/p/4293f6aa67a481719817ce1fcd439849", "서고": "https://app.notion.com/p/4293f6aa67a48129bf35f100b0206387", "결과": "생성"},
+    {"id": "from-one-claude-code-session-to-a-team-o-4f6cf397", "source_library": "https://app.notion.com/p/4293f6aa67a481559479c489b2eb5f2a", "서고": "https://app.notion.com/p/4293f6aa67a48135a5e0e4b3ce5da25d", "결과": "생성"},
+    {"id": "week-progress-806a7ddd", "source_library": "https://app.notion.com/p/4293f6aa67a4811aa572e3d92e22e455", "서고": "https://app.notion.com/p/4293f6aa67a481608120eb196df5b626", "결과": "생성"}
+  ],
+  "전체수집건수": 169,
+  "메모": "12건 전건 2단계 생성. 원문이 14KB 근처에서 잘린 4건(v2.1.334·huashu-motion·prompt cache·from-one)과 잘린 트윗 1건은 접근상태 '일부 확인'. 마크다운 오류 2건(<file> 꺾쇠, 링크 감싼 이미지) 고쳐 재시도 성공. 서고 태그 '도구'가 옵션에 없어 '실습'으로 대체. 브리핑 출처 33묶음·169건 전체 수록."
+}
