@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-01",
+  "브리핑페이지": "https://www.notion.so/4293f6aa67a4819ab496fbb9b39abd7a",
+  "정식아카이빙": [
+    {"id": "skills-9467b13f", "source_library": "https://www.notion.so/4293f6aa67a48156aa66cf36c805824f", "서고": "https://www.notion.so/4293f6aa67a4814f95bcc5328954f1f9", "결과": "생성"},
+    {"id": "v2-1-333-c13aec13", "source_library": "https://www.notion.so/4293f6aa67a481c39348cf77573b4496", "서고": "https://www.notion.so/4293f6aa67a4816cbd3acaaef9e9d3dc", "결과": "생성"},
+    {"id": "safe-anything-b0d71194", "source_library": "https://www.notion.so/4293f6aa67a481a68b0fe37b61c71bae", "서고": "https://www.notion.so/4293f6aa67a4810e9fd4e15c744f6a4c", "결과": "생성"},
+    {"id": "2127538548119339339-715e57f8", "source_library": "https://www.notion.so/4293f6aa67a481ce981de190d6a824fb", "서고": "https://www.notion.so/4293f6aa67a481e9900dc3e57a239efb", "결과": "생성"},
+    {"id": "2127474840118702200-154697e3", "source_library": "https://www.notion.so/4293f6aa67a48133b1a6d4682276a43d", "서고": "https://www.notion.so/4293f6aa67a4811cb6d5e8d11815c99d", "결과": "생성"},
+    {"id": "claude-isnt-just-refusing-ml-work-anymor-a4f0bd60", "source_library": "https://www.notion.so/4293f6aa67a481b080edc1cdb39e5046", "서고": "https://www.notion.so/4293f6aa67a481b1b4dac184506a91cc", "결과": "생성"},
+    {"id": "people-must-remain-in-control-of-the-fut-42e75c4e", "source_library": "https://www.notion.so/4293f6aa67a481ecba2edc7305d74fcd", "서고": "https://www.notion.so/4293f6aa67a481e3ba50e0daefa19e19", "결과": "생성"},
+    {"id": "weights-as-code-pages-dev-ced07196", "source_library": "https://www.notion.so/4293f6aa67a48189a15bc3e2ee35205b", "서고": "https://www.notion.so/4293f6aa67a481109195d2e1b859f9aa", "결과": "생성"},
+    {"id": "netomi-2026-56ed0454", "source_library": "https://www.notion.so/4293f6aa67a481eea915e0a1b01a77a4", "서고": "https://www.notion.so/4293f6aa67a4819b9f4fdce93244bf60", "결과": "생성"},
+    {"id": "claude-and-i-found-a-dwarf-planet-candid-d29d74c6", "source_library": "https://www.notion.so/4293f6aa67a481a18203d86e96d2ee3b", "서고": "https://www.notion.so/4293f6aa67a4815fb21ae3f7d70e582a", "결과": "생성"},
+    {"id": "1-0e3bf56e", "source_library": "https://www.notion.so/4293f6aa67a481f88697f8822157a45b", "서고": "https://www.notion.so/4293f6aa67a481398513dec8bda1f2da", "결과": "생성"},
+    {"id": "2127397764250456277-a034944d", "source_library": "https://www.notion.so/4293f6aa67a4811ca3fee5a24e5d82dc", "서고": "https://www.notion.so/4293f6aa67a48141b765fe293911574e", "결과": "생성"}
+  ],
+  "전체수집건수": 134,
+  "메모": "12건 전부 2단계 생성(중복 0). 접근상태 일부 확인 5건 — v2.1.333·safe-anything 은 수집 원문이 14KB 에서 잘림, X 트윗 2건은 본문 중간 끊김, 레딧 1건은 403 차단으로 본문 미확보(정리본에 명시). GitHub 원문은 사이트 공통 메뉴 문구만 빼고 저장소 영역을 그대로 옮김. Reddit 수집기 6곳 429/404 실패."
+}
