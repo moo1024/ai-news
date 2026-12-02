@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-03",
+  "브리핑페이지": "https://app.notion.com/p/42a3f6aa67a481be9393f11f8b3e74fb",
+  "정식아카이빙": [
+    {"id": "2128176059686248660-97cdfc2c", "source_library": "https://app.notion.com/p/42a3f6aa67a48136a34cd1bddb46a57f", "서고": "https://app.notion.com/p/42a3f6aa67a481868d64e78f9479d351", "결과": "생성"},
+    {"id": "2128136924430991456-d6cd6a8c", "source_library": "https://app.notion.com/p/42a3f6aa67a4817eb443d3febeb9c606", "서고": "https://app.notion.com/p/42a3f6aa67a48197b866e1224a366ce8", "결과": "생성"},
+    {"id": "2128193948124619259-2bdc01fc", "source_library": "https://app.notion.com/p/42a3f6aa67a4819b8217cfcda8865ace", "서고": "https://app.notion.com/p/42a3f6aa67a48166b4a5c973f86f9e1e", "결과": "생성"},
+    {"id": "robots-13a779a9", "source_library": "https://app.notion.com/p/42a3f6aa67a481a486c8ebc374766d28", "서고": "https://app.notion.com/p/42a3f6aa67a481698227f48eb25aa004", "결과": "생성"},
+    {"id": "the-bitter-lesson-ate-your-ai-factory-488644cd", "source_library": "https://app.notion.com/p/42a3f6aa67a4814292ffeacc650f1b70", "서고": "https://app.notion.com/p/42a3f6aa67a481d78149fb61d6e524a1", "결과": "생성"},
+    {"id": "the-demand-for-frontier-intelligence-f2921a41", "source_library": "https://app.notion.com/p/42a3f6aa67a48164a102d1b781cb6078", "서고": "https://app.notion.com/p/42a3f6aa67a4815ca05de90342a54185", "결과": "생성"},
+    {"id": "expanding-our-salesforce-partnership-a7ba952e", "source_library": "https://app.notion.com/p/42a3f6aa67a481dc8d8bebe1df6d0972", "서고": "https://app.notion.com/p/42a3f6aa67a4813e9863c9daddf5e477", "결과": "생성"},
+    {"id": "no-internal-external-gap-076a2847", "source_library": "https://app.notion.com/p/42a3f6aa67a4814abb0ce1c72813bd9d", "서고": "https://app.notion.com/p/42a3f6aa67a48128b14ede1bdbee76f6", "결과": "생성"},
+    {"id": "linger-4eebbb4a", "source_library": "https://app.notion.com/p/42a3f6aa67a481c788a6f44a396d5ae3", "서고": "https://app.notion.com/p/42a3f6aa67a481ce9e51ee9f9d966d8b", "결과": "생성"},
+    {"id": "tstack-418b9f16", "source_library": "https://app.notion.com/p/42a3f6aa67a481e1913adb320085a306", "서고": "https://app.notion.com/p/42a3f6aa67a4812ba7f1d0711b1c330d", "결과": "생성"},
+    {"id": "ai-software-factories-still-need-human-h-046a8de9", "source_library": "https://app.notion.com/p/42a3f6aa67a48137abe4f095107432a3", "서고": "https://app.notion.com/p/42a3f6aa67a481388dd7cf6a3ead9c7c", "결과": "생성"},
+    {"id": "designing-tomorrows-airport-journeys-wit-6ce110d5", "source_library": "https://app.notion.com/p/42a3f6aa67a48182a800e5accfd80441", "서고": "https://app.notion.com/p/42a3f6aa67a4814e9d89d54b87fefacb", "결과": "생성"}
+  ],
+  "전체수집건수": 172,
+  "메모": "노션 마크다운 제약으로 이미지·링크 이미지는 변환했고, TechCrunch·Microsoft 본문의 공백 전용 줄은 합쳤다. 전화번호 1건은 [마스킹]. 원문 4건(AWS 트윗, dwarkesh, linger, tstack 마지막 줄)은 일부 잘렸고 그중 3건(AWS 트윗, dwarkesh, linger)은 접근상태를 일부 확인으로 표시했다. 브리핑 본문의 비터 레슨 서고 링크는 생성 직후 오타가 있어 바로잡았다."
+}
