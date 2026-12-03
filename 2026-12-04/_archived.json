@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-04",
+  "브리핑페이지": "https://app.notion.com/p/42b3f6aa67a48168b298c308955dba90",
+  "정식아카이빙": [
+    {"id": "2128275305320399293-31095289", "source_library": "https://app.notion.com/p/42b3f6aa67a481febc27e8bea1c60d4e", "서고": "https://app.notion.com/p/42b3f6aa67a48163a9d4fdf5a85625fc", "결과": "생성"},
+    {"id": "v2-1-336-507ce3c3", "source_library": "https://app.notion.com/p/42b3f6aa67a48134abe1ed62dd7563d3", "서고": "https://app.notion.com/p/42b3f6aa67a481a7869be10a20a98507", "결과": "생성"},
+    {"id": "rust-anything-8129f68e", "source_library": "https://app.notion.com/p/41d3f6aa67a481b1a629d75426e86d83", "서고": "https://app.notion.com/p/41d3f6aa67a48175a3d4d2d93630c8f3", "결과": "중복 — 건너뜀"},
+    {"id": "forma-d9847202", "source_library": "https://app.notion.com/p/42b3f6aa67a4814ca87bf7d3c6b7ede5", "서고": "https://app.notion.com/p/42b3f6aa67a4810e868cd1f288bf0181", "결과": "생성"},
+    {"id": "v2-1-335-708d098a", "source_library": "https://app.notion.com/p/42b3f6aa67a481a9bd7ef625636c5ca9", "서고": "https://app.notion.com/p/42b3f6aa67a481e0b6f5ffda59d48c05", "결과": "생성"},
+    {"id": "2128580034936087028-c54ca18c", "source_library": "https://app.notion.com/p/42b3f6aa67a4817fb623d4cc73243b38", "서고": "https://app.notion.com/p/42b3f6aa67a481ad88f5fd12ddc823aa", "결과": "생성"},
+    {"id": "2128536778009108496-057d474f", "source_library": "https://app.notion.com/p/42b3f6aa67a481c785d9c6606ea5f32f", "서고": "https://app.notion.com/p/42b3f6aa67a4815dafaaebeef7d381d7", "결과": "생성"},
+    {"id": "man-hooks-up-his-1994-jeep-cherokee-to-c-f1a5d977", "source_library": "https://app.notion.com/p/42b3f6aa67a481faa5dafbe32f5d4868", "서고": "https://app.notion.com/p/42b3f6aa67a48175a205d5b88f65b670", "결과": "생성"},
+    {"id": "rex-available-to-everyone-3d6cda52", "source_library": "https://app.notion.com/p/42b3f6aa67a481a2b0edca422a0fc76d", "서고": "https://app.notion.com/p/42b3f6aa67a481c3b996f9b6a9426204", "결과": "생성"},
+    {"id": "feed-a-bee-11c80f76", "source_library": "https://app.notion.com/p/42b3f6aa67a481ae848ff60707e597e0", "서고": "https://app.notion.com/p/42b3f6aa67a481d6b15af1a1bd697ace", "결과": "생성"},
+    {"id": "intuit-cf4c73d7", "source_library": "https://app.notion.com/p/42b3f6aa67a481a78f9ec262fb1742ea", "서고": "https://app.notion.com/p/42b3f6aa67a481aa9a56d327682b9c67", "결과": "생성"},
+    {"id": "how-we-measure-alignment-ec02305e", "source_library": "https://app.notion.com/p/42b3f6aa67a4811092f1c8fd2e65f253", "서고": "https://app.notion.com/p/42b3f6aa67a4813280c0e7eaa91243e8", "결과": "생성"}
+  ],
+  "전체수집건수": 171,
+  "메모": "생성 11·중복 1(rust-anything, 2026-11-19 등록분). 일부 확인 5건(X 2건·v2.1.335·v2.1.336·forma, 수집 원문 잘림). 원문 정본은 손으로 옮겨 마크다운 서식을 정리했고 수집 파일 머리말·반복 배지·앵커 링크·일부 페이지 하단 안내 문구 제외(Jeep 기사는 사이트 메뉴·광고·관련 기사 목록 제외). 원문과 글자 단위 자동 대조는 안 함"
+}
