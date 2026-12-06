@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-06",
+  "브리핑페이지": "https://app.notion.com/p/42e3f6aa67a48106bcb3e1caf8131b26",
+  "정식아카이빙": [
+    {"id": "papercraft-4d439123", "source_library": "https://app.notion.com/p/42e3f6aa67a481c3ac9ceefcf438bb81", "서고": "https://app.notion.com/p/42e3f6aa67a4812694b9f2aac400fd60", "결과": "생성"},
+    {"id": "FreeHand-5a5425d0", "source_library": "https://app.notion.com/p/42e3f6aa67a481789b39f8fdfba8f541", "서고": "https://app.notion.com/p/42e3f6aa67a48177a2a5e1a23aabef3f", "결과": "생성"},
+    {"id": "vibe-5e0b8e73", "source_library": "https://app.notion.com/p/42e3f6aa67a481d6a257d04ea0985f11", "서고": "https://app.notion.com/p/42e3f6aa67a481a78355cfb32ecffba5", "결과": "생성"},
+    {"id": "mcpfs-fde640df", "source_library": "https://app.notion.com/p/42e3f6aa67a4813eb966d2529a144034", "서고": "https://app.notion.com/p/42e3f6aa67a481cc9e33f8d2a4e2951b", "결과": "생성"},
+    {"id": "claude-drone-4067f4c7", "source_library": "https://app.notion.com/p/42e3f6aa67a481e3a794cddd1e19c1ff", "서고": "https://app.notion.com/p/42e3f6aa67a48103814cd2377b9f1bc7", "결과": "생성"},
+    {"id": "claude-coke-blog-9c5bc6e0", "source_library": "https://app.notion.com/p/42e3f6aa67a4818db9dec3c9b39207f7", "서고": "https://app.notion.com/p/42e3f6aa67a4816db336f72e360938ff", "결과": "생성"},
+    {"id": "the-bitter-lesson-for-agent-memory-25ccf90f", "source_library": "https://app.notion.com/p/42e3f6aa67a48145a2dedce995dc8d9f", "서고": "https://app.notion.com/p/42e3f6aa67a481dd8a17d633c46c6d69", "결과": "생성"},
+    {"id": "2128949248779833491-81d8b6c2", "source_library": "https://app.notion.com/p/42e3f6aa67a4812db84cdc900f5df57b", "서고": "https://app.notion.com/p/42e3f6aa67a4813983ccdd6dd42bf0e9", "결과": "생성"},
+    {"id": "joint-statement-recent-advances-cryptogr-819f28e6", "source_library": "https://app.notion.com/p/42e3f6aa67a4819a9e10c3239a671969", "서고": "https://app.notion.com/p/42e3f6aa67a481768980f2c77e92c2be", "결과": "생성"},
+    {"id": "v2-7-0-01b55f42", "source_library": "https://app.notion.com/p/42e3f6aa67a4811997d1d7610d74ff53", "서고": "https://app.notion.com/p/42e3f6aa67a48163b44fee9f74e92d57", "결과": "생성"},
+    {"id": "datasette-agent-34ef841f", "source_library": "https://app.notion.com/p/42e3f6aa67a48103bce2c14aef13d35f", "서고": "https://app.notion.com/p/42e3f6aa67a4815cb6c0f4734b18085d", "결과": "생성"},
+    {"id": "3n3vch2cafc27-b81ed20f", "source_library": "https://app.notion.com/p/42e3f6aa67a4816d9b73f1e228e624fc", "서고": "https://app.notion.com/p/42e3f6aa67a481e5ad7cc7bbb0d4a984", "결과": "생성"}
+  ],
+  "전체수집건수": 137,
+  "메모": "12건 전부 2단계 생성. 수집 원문이 약 14KB에서 잘린 6건(vibe·v2.7.0·FreeHand·mcpfs·claude-coke·bitter-lesson)과 Bluesky 1건은 접근상태 '일부 확인'. FreeHand 원문의 서명 링크(jwt)는 [마스킹]. Reddit 6개 출처는 수집 단계에서 429·404로 실패."
+}
