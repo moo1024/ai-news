@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-07",
+  "브리핑페이지": "https://www.notion.so/42e3f6aa67a481068a70d8b6495be169",
+  "정식아카이빙": [
+    {"id": "unslop-anything-7c1b1efc", "source_library": "https://www.notion.so/42e3f6aa67a4813694d1f4c9906416ab", "서고": "https://www.notion.so/42e3f6aa67a4814eadeff186300fbe35", "결과": "생성"},
+    {"id": "bb865b2799d3f86d55fde62d7911afbb-ee15c5b8", "source_library": "https://www.notion.so/42e3f6aa67a48107af4ec0326520aa5a", "서고": "https://www.notion.so/42e3f6aa67a4814a8fd8c3bfc59c152f", "결과": "생성"},
+    {"id": "2128911006709457268-87d1cf35", "source_library": "https://www.notion.so/42e3f6aa67a481f59a09e0dcecc80e9c", "서고": "https://www.notion.so/42e3f6aa67a481f09032cb83986ee292", "결과": "생성"},
+    {"id": "2128328091781226844-3f592e40", "source_library": "https://www.notion.so/42e3f6aa67a481ff9e4ce3baf6a51937", "서고": "https://www.notion.so/42e3f6aa67a481fbb7e1cc89e5d739ae", "결과": "생성"},
+    {"id": "datasette-apps-8f1c82b2", "source_library": "https://www.notion.so/42e3f6aa67a4819a85ffe5b7ae3f6908", "서고": "https://www.notion.so/42e3f6aa67a48194bf25fb577c0bfd2a", "결과": "생성"},
+    {"id": "apple-ai-agent-app-store-7f70ff4c", "source_library": "https://www.notion.so/42e3f6aa67a481d494b7d3067f477613", "서고": "https://www.notion.so/42e3f6aa67a481d59abfe4e438271483", "결과": "생성"},
+    {"id": "3n3zr3ti6rk2l-0c8ee058", "source_library": "https://www.notion.so/42e3f6aa67a481b083a0fc8b0fdcb3a0", "서고": "https://www.notion.so/42e3f6aa67a48184a3d6cac3d9b545d9", "결과": "생성"},
+    {"id": "3n3yb4oywvs2l-1f430df0", "source_library": "https://www.notion.so/42e3f6aa67a4815b89dee1c1ee379711", "서고": "https://www.notion.so/42e3f6aa67a48166bbb8f9cf83638d33", "결과": "생성"},
+    {"id": "datasette-llm-a388511c", "source_library": "https://www.notion.so/42e3f6aa67a481d5ac28ed7edab63286", "서고": "https://www.notion.so/42e3f6aa67a4817289efcc906fc02702", "결과": "생성"},
+    {"id": "3n3xjnfhork26-0b1772c9", "source_library": "https://www.notion.so/42e3f6aa67a481beaf17c8ed26b00991", "서고": "https://www.notion.so/42e3f6aa67a4816b8eddc0fdcccbebf1", "결과": "생성"},
+    {"id": "3n3zsuwm4fs2j-9dbf23d3", "source_library": "https://www.notion.so/42e3f6aa67a48169ad7efe127f8bd2ab", "서고": "https://www.notion.so/42e3f6aa67a481368ebbd9a91790b81c", "결과": "생성"},
+    {"id": "joint-statement-from-openai-and-anthropi-9ed20d42", "source_library": "https://www.notion.so/42e3f6aa67a481848263c813aa437dfc", "서고": "https://www.notion.so/42e3f6aa67a4815aaf55fb47c790cb07", "결과": "생성"}
+  ],
+  "전체수집건수": 109,
+  "메모": "12건 모두 id·URL 중복 없음, 2단계 생성. 수집 원문이 잘린 unslop-anything·PQC 성명 X 게시물·CFO 트윗(영상 미수집)은 접근상태 '일부 확인'. 링크로 감싼 이미지는 노션 형식상 단독 이미지로 옮겼고, Verge 내비게이션·광고 이미지와 사이트 푸터는 제외. Bloomberg 링크 accessToken은 [마스킹]. Simon Willison의 공동성명 인용은 12-06에 들어간 성명 원문과 내용이 겹치지만 id가 달라 별도 생성하고, 서고 본문에 기존 페이지를 링크해 둠."
+}
