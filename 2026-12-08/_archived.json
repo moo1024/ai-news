@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-08",
+  "브리핑페이지": "https://www.notion.so/42f3f6aa67a48180b180eae762e916cd",
+  "정식아카이빙": [
+    {"id": "v2-1-339-fa04f532", "source_library": "https://www.notion.so/42f3f6aa67a48191a9e9feb7e6583386", "서고": "https://www.notion.so/42f3f6aa67a481039b12e4003b1eb58b", "결과": "생성"},
+    {"id": "fast-anything-3400785e", "source_library": "", "서고": "", "결과": "중복 — 건너뜀"},
+    {"id": "sculta-e327d0bf", "source_library": "https://www.notion.so/42f3f6aa67a4810aa24edee887db2f5a", "서고": "https://www.notion.so/42f3f6aa67a481adae95e68978d479a5", "결과": "생성"},
+    {"id": "Game-Anything-a8957376", "source_library": "https://www.notion.so/42f3f6aa67a48148bbbfd219833a1036", "서고": "https://www.notion.so/42f3f6aa67a4812fa851f3ae4f613200", "결과": "생성"},
+    {"id": "item-id-50796504-d4327896", "source_library": "https://www.notion.so/42f3f6aa67a4815cae72c3251bf78e1b", "서고": "https://www.notion.so/42f3f6aa67a481388b2cf33c0fed0edc", "결과": "생성"},
+    {"id": "tv-2026-1017-7bebb0db", "source_library": "https://www.notion.so/42f3f6aa67a481448849dabee6ab6e91", "서고": "https://www.notion.so/42f3f6aa67a481c7b11bda9a010ffd85", "결과": "생성"},
+    {"id": "2129265016436334731-e5c3aac8", "source_library": "https://www.notion.so/42f3f6aa67a481fa932fe4b0551c1bf9", "서고": "https://www.notion.so/42f3f6aa67a4819fa95ceae7889546e5", "결과": "생성"},
+    {"id": "2129264898932899987-bbc0548d", "source_library": "https://www.notion.so/42f3f6aa67a48146831deb64cf36122e", "서고": "https://www.notion.so/42f3f6aa67a4811cbcb2f99691cf71ba", "결과": "생성"},
+    {"id": "index-html-9acfd45b", "source_library": "https://www.notion.so/42f3f6aa67a4818093edc60c2373af51", "서고": "https://www.notion.so/42f3f6aa67a481f680f9de3e7404694f", "결과": "생성"},
+    {"id": "transcribe-2-ebacc5af", "source_library": "https://www.notion.so/42f3f6aa67a48176bc98c6daf890eebf", "서고": "https://www.notion.so/42f3f6aa67a48102b546f416d4de89b3", "결과": "생성"},
+    {"id": "kaggle-ai-evaluation-intensive-course-ja-84c676fe", "source_library": "https://www.notion.so/42f3f6aa67a48103a26cd529059eaeb4", "서고": "https://www.notion.so/42f3f6aa67a481df9e0bea089e806466", "결과": "생성"},
+    {"id": "llm-ui-smells-c8e49425", "source_library": "https://www.notion.so/42f3f6aa67a481eba311c602ad51a2f8", "서고": "https://www.notion.so/42f3f6aa67a481ec81faf5d3159d8993", "결과": "생성"}
+  ],
+  "전체수집건수": 114,
+  "메모": "11건 2단계 생성, fast-anything 은 2026-11-23 에 같은 URL 로 이미 들어가 있어 건너뜀(Source Library 4213f6aa67a48142918acc0e91d810d8). 수집 원문이 잘리거나 사이트 메뉴만 잡힌 9건(v2.1.339·sculta·Game-Anything·HN 토론 댓글 9/48·TeamViewer·Little Snitch·Kaggle·두 X 트윗)은 접근상태 '일부 확인'. 공동성명 트윗 2건은 12-06·12-07 기존 정리본에, Simon Willison UI 냄새 글은 12-07 Gist 정리본에 관련 링크로 연결. 기존 페이지는 수정하지 않음."
+}
