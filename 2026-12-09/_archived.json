@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-09",
+  "브리핑페이지": "https://app.notion.com/p/4303f6aa67a48176b798ef63abadbe08",
+  "정식아카이빙": [
+    {"id": "v2-1-340-3b83c62d", "source_library": "https://app.notion.com/p/4303f6aa67a481d4afe2fa7d1a68d827", "서고": "https://app.notion.com/p/4303f6aa67a481589ebfeffe7fb07622", "결과": "생성"},
+    {"id": "stack-diagram-d4458417", "source_library": "", "서고": "", "결과": "중복 — 건너뜀"},
+    {"id": "vulnerability-response-with-ai-32a73805", "source_library": "https://app.notion.com/p/4303f6aa67a481cab303c585ada647e0", "서고": "https://app.notion.com/p/4303f6aa67a4818fafbfe4ee44277275", "결과": "생성"},
+    {"id": "copilot-fusion-1-among-coding-agents-at-2f9ccdae", "source_library": "https://app.notion.com/p/4303f6aa67a481c69148f84a73b6114b", "서고": "https://app.notion.com/p/4303f6aa67a48127880fdedb78868d4a", "결과": "생성"},
+    {"id": "2130380794904317956-9cffb363", "source_library": "https://app.notion.com/p/4303f6aa67a4813499c7e4244dfd87b1", "서고": "https://app.notion.com/p/4303f6aa67a481f6be54f29914f7d7e6", "결과": "생성"},
+    {"id": "2130347348953845824-8af9996b", "source_library": "https://app.notion.com/p/4303f6aa67a4819fb24be493514b5535", "서고": "https://app.notion.com/p/4303f6aa67a481f29541c20f18f27f18", "결과": "생성"},
+    {"id": "perplexity-builds-and-secures-codex-cc87b25e", "source_library": "https://app.notion.com/p/4303f6aa67a481e889cde8371823bbbf", "서고": "https://app.notion.com/p/4303f6aa67a4816881aae24ef17297f0", "결과": "생성"},
+    {"id": "millennium-expands-openai-access-9d829458", "source_library": "https://app.notion.com/p/4303f6aa67a4819383d2e39e117a816b", "서고": "https://app.notion.com/p/4303f6aa67a481778a50db45ca4509dc", "결과": "생성"},
+    {"id": "2130380798281068685-00d51218", "source_library": "https://app.notion.com/p/4303f6aa67a4819db7d8c44ea0baa44e", "서고": "https://app.notion.com/p/4303f6aa67a481dfb3dae2479ac60ef8", "결과": "생성"},
+    {"id": "nano-banana-3-brings-precise-creative-co-dae8af6d", "source_library": "https://app.notion.com/p/4303f6aa67a481179504e507022a35e2", "서고": "https://app.notion.com/p/4303f6aa67a48159877ef47f792a0588", "결과": "생성"},
+    {"id": "3n46bdfvy522a-075ca970", "source_library": "https://app.notion.com/p/4303f6aa67a481baa1a6fc16201f7162", "서고": "https://app.notion.com/p/4303f6aa67a481da8269dbf4bf684b61", "결과": "생성"},
+    {"id": "anthropic-6c5bc784", "source_library": "https://app.notion.com/p/4303f6aa67a481729941d2a39f751a57", "서고": "https://app.notion.com/p/4303f6aa67a48118b0a2d817f57e63e4", "결과": "생성"}
+  ],
+  "전체수집건수": 159,
+  "메모": "stack-diagram 은 2026-11-24 에 원문 정본·정리본이 이미 있어 건너뜀. Nano Banana 3 블로그는 수집본이 중간에 잘려 접근상태 '일부 확인'. Millennium·Simon Willison·Nano Banana 원문은 사이트 메뉴·푸터를 빼고 본문만 옮김."
+}
