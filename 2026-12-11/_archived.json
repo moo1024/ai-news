@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-11",
+  "브리핑페이지": "https://app.notion.com/p/4323f6aa67a48110b425f3786d9ad3c0",
+  "정식아카이빙": [
+    {"id": "v2-1-345-3f1000d1", "source_library": "https://app.notion.com/p/4323f6aa67a481c3b5b2c2ec00ddf8b3", "서고": "https://app.notion.com/p/4323f6aa67a4818ab3b7c571e288c5f3", "결과": "생성"},
+    {"id": "skills-b4c254a7", "source_library": "https://app.notion.com/p/4323f6aa67a481d59c53cc0c5db8e771", "서고": "https://app.notion.com/p/4323f6aa67a4812bab0ad2202145495e", "결과": "생성"},
+    {"id": "2131102053875544569-33ba3edf", "source_library": "https://app.notion.com/p/4323f6aa67a4815283e7edd5c145099c", "서고": "https://app.notion.com/p/4323f6aa67a481eb9125fe92443efccb", "결과": "생성"},
+    {"id": "2131129311134650805-7da9a30e", "source_library": "https://app.notion.com/p/4323f6aa67a481589264daeede5308f1", "서고": "https://app.notion.com/p/4323f6aa67a4814fad9feb3fc98bf2a6", "결과": "생성"},
+    {"id": "2131026645905551768-a48294ae", "source_library": "https://app.notion.com/p/4323f6aa67a48191afdece498e2b23e8", "서고": "https://app.notion.com/p/4323f6aa67a481889707d2580f6a5558", "결과": "생성"},
+    {"id": "rust-v0-176-0-b06c4e4d", "source_library": "https://app.notion.com/p/4323f6aa67a4810985d2cad63f1b689b", "서고": "https://app.notion.com/p/4323f6aa67a4812d93eaeb58b785e677", "결과": "생성"},
+    {"id": "Qwen-SVG-c75683e9", "source_library": "https://app.notion.com/p/4323f6aa67a48157a3f7eca7ea248ea1", "서고": "https://app.notion.com/p/4323f6aa67a4814e883bdbe1efbc8ca3", "결과": "생성"},
+    {"id": "deepseek-ipo-250-billion-5aae65ec", "source_library": "https://app.notion.com/p/4323f6aa67a4811ca10deee66e466b71", "서고": "https://app.notion.com/p/4323f6aa67a4812fadc2fc65be4face8", "결과": "생성"},
+    {"id": "gemini-transcribe-1-943cb21e", "source_library": "https://app.notion.com/p/4323f6aa67a4814d88ede97fbb985f8f", "서고": "https://app.notion.com/p/4323f6aa67a481aca392c952b2871738", "결과": "생성"},
+    {"id": "investing-in-san-francisco-housing-6038bf24", "source_library": "https://app.notion.com/p/4323f6aa67a481df9a2df3f5bded90da", "서고": "https://app.notion.com/p/4323f6aa67a48168a3d7f2fbfc8e08e3", "결과": "생성"},
+    {"id": "honoring-human-rights-defenders-26704865", "source_library": "https://app.notion.com/p/4323f6aa67a481cf9184d48d874a6f9a", "서고": "https://app.notion.com/p/4323f6aa67a481769445cd8dd4954d7b", "결과": "생성"},
+    {"id": "lovable-86761cf8", "source_library": "https://app.notion.com/p/4323f6aa67a481aaa16de578187dd2af", "서고": "https://app.notion.com/p/4323f6aa67a48131a56ef55a7815aa2a", "결과": "생성"}
+  ],
+  "전체수집건수": 175,
+  "메모": "12건 전부 생성(중복 0). 접근상태 '일부 확인' 7건 — v2.1.345·Codex·skills·Qwen-SVG·Lovable·dot·cryo-EM(수집 원문이 끊겼거나 영상·첨부 미확인, 추가 조회는 권한 거부로 못 함). 수집 단계 실패: Reddit 6곳, 코딩에이전트(HN). 정본 중 일부는 화면 공통 요소·중복 열을 빼고 Qwen 서명 URL 키는 [마스킹]."
+}
