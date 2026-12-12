@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-13",
+  "브리핑페이지": "https://app.notion.com/p/4343f6aa67a4819d8ff3c25da28cec3c",
+  "정식아카이빙": [
+    {"id": "opengame-9a2d9775", "source_library": "https://app.notion.com/p/4263f6aa67a48103a9b2ee72163545ca", "서고": "https://app.notion.com/p/4263f6aa67a48100a0ecef3d311f232a", "결과": "중복 — 건너뜀"},
+    {"id": "inference-optimisation-skill-a70cae4c", "source_library": "https://app.notion.com/p/4263f6aa67a48160967de60ec31fd39f", "서고": "https://app.notion.com/p/4263f6aa67a48107b858c451949029de", "결과": "중복 — 건너뜀"},
+    {"id": "rust-v0-177-4-c0ce63c7", "source_library": "https://app.notion.com/p/4343f6aa67a481178e2cdebf838df239", "서고": "https://app.notion.com/p/4343f6aa67a481578aeec9e6419a84bd", "결과": "생성"},
+    {"id": "2131479048404742555-e9d6e73f", "source_library": "https://app.notion.com/p/4343f6aa67a481fdbe54e4a76b1afe9b", "서고": "https://app.notion.com/p/4343f6aa67a48105aec0e00aa8179c39", "결과": "생성"},
+    {"id": "2131398848014888976-aea8a43b", "source_library": "https://app.notion.com/p/4343f6aa67a481f89b04dce4ad18ad2c", "서고": "https://app.notion.com/p/4343f6aa67a4813f9727d2b14f0d4893", "결과": "생성"},
+    {"id": "item-id-50859956-3b1a8741", "source_library": "https://app.notion.com/p/4343f6aa67a4813782cbfe2bf405d75f", "서고": "https://app.notion.com/p/4343f6aa67a4814b922fc8f7d9e557f3", "결과": "생성"},
+    {"id": "2131159012800626885-ecd947f2", "source_library": "https://app.notion.com/p/4343f6aa67a4818c81feda0f304f1919", "서고": "https://app.notion.com/p/4343f6aa67a481b391fed431eacb7c6a", "결과": "생성"},
+    {"id": "pricing-eb3bbaf1", "source_library": "https://app.notion.com/p/4343f6aa67a481368daefae111542368", "서고": "https://app.notion.com/p/4343f6aa67a48119960dc3e65f6ff31d", "결과": "생성"},
+    {"id": "search-smuggling-e1872195", "source_library": "https://app.notion.com/p/4343f6aa67a481dfb496c269cbb10d84", "서고": "https://app.notion.com/p/4343f6aa67a48181ab36c7ea133e7769", "결과": "생성"},
+    {"id": "2026-12-10-treginaldgibbons-isyoursonano-f41254cd", "source_library": "https://app.notion.com/p/4343f6aa67a48129b57ee70fd9aac069", "서고": "https://app.notion.com/p/4343f6aa67a48182a13cd481d4973e74", "결과": "생성"},
+    {"id": "v2-8-0-542531d5", "source_library": "https://app.notion.com/p/4343f6aa67a4812fb83fe02dd9393fb1", "서고": "https://app.notion.com/p/4343f6aa67a481a6a1ded47c921d06a9", "결과": "생성"},
+    {"id": "ainews-template-substack-style-c0d3c3f9f-b4ac807f", "source_library": "https://app.notion.com/p/4343f6aa67a481cea729dbde4af4b0d7", "서고": "https://app.notion.com/p/4343f6aa67a4813297a3c4ef8cb6f1df", "결과": "생성"}
+  ],
+  "전체수집건수": 129,
+  "메모": "후보 12건 중 10건 2단계 생성, opengame·inference-optimisation-skill 2건은 2026-11-28 기존 행과 원본 링크가 같아 건너뜀. Reddit 6개 출처는 수집 단계에서 429/404 실패."
+}
