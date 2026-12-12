@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-12",
+  "브리핑페이지": "https://app.notion.com/p/4343f6aa67a481389237d2bdf3eb66b5",
+  "정식아카이빙": [
+    {"id": "2131479599213351401-6f7f49b4", "source_library": "https://app.notion.com/p/4343f6aa67a481e6818cfebe813c5061", "서고": "https://app.notion.com/p/4343f6aa67a48172a611e66dcb218109", "결과": "생성"},
+    {"id": "KuroCat-21ba123e", "source_library": "https://app.notion.com/p/4343f6aa67a481dfa1b5f984ac567b3d", "서고": "https://app.notion.com/p/4343f6aa67a48121aa71d981fe34b430", "결과": "생성"},
+    {"id": "introducing-gpt-6-3-astra-a0beaac7", "source_library": "https://app.notion.com/p/4343f6aa67a481ae88cfda74557f0d1e", "서고": "https://app.notion.com/p/4343f6aa67a481afa8f2fe6846a2700c", "결과": "생성"},
+    {"id": "v2-1-346-53ea7966", "source_library": "https://app.notion.com/p/4343f6aa67a481389dd9e84724a701b2", "서고": "https://app.notion.com/p/4343f6aa67a481479006d95a8b7116f0", "결과": "생성"},
+    {"id": "2131478545449046096-47389592", "source_library": "https://app.notion.com/p/4343f6aa67a4819a818ffd7f72b88acd", "서고": "https://app.notion.com/p/4343f6aa67a481b296ece9517d6ceb2b", "결과": "생성"},
+    {"id": "2131466959531442389-8764992c", "source_library": "https://app.notion.com/p/4343f6aa67a481bc91b3e2e9110cf405", "서고": "https://app.notion.com/p/4343f6aa67a4812ba490f1c9d9c471a8", "결과": "생성"},
+    {"id": "anthropic-ceo-dario-amodei-wants-c1f06581", "source_library": "https://app.notion.com/p/4343f6aa67a48131ad81cb44e5936fac", "서고": "https://app.notion.com/p/4343f6aa67a48107ac23e759f6a3c666", "결과": "생성"},
+    {"id": "rust-v0-177-3-9b955913", "source_library": "https://app.notion.com/p/4343f6aa67a4815f98b6cd738283a19a", "서고": "https://app.notion.com/p/4343f6aa67a481228fdefe67e59f7c69", "결과": "생성"},
+    {"id": "openface-co-66d8794a", "source_library": "https://app.notion.com/p/4343f6aa67a4816dac00ed1fdf3d5344", "서고": "https://app.notion.com/p/4343f6aa67a481f8a33eecfb7bb5184a", "결과": "생성"},
+    {"id": "gpt-6-3-astra-new-number-two-intelligenc-8176e92e", "source_library": "https://app.notion.com/p/4343f6aa67a48151a39eea1c6e41aa77", "서고": "https://app.notion.com/p/4343f6aa67a4810cb442c0ebe861e4c0", "결과": "생성"},
+    {"id": "rust-v0-177-1-b18e8171", "source_library": "https://app.notion.com/p/4343f6aa67a4816ca206ea6eb6f5e8eb", "서고": "https://app.notion.com/p/4343f6aa67a4811bb40ac0c8d30653e2", "결과": "생성"},
+    {"id": "rust-v0-176-1-970a8c50", "source_library": "https://app.notion.com/p/4343f6aa67a481f9bf91d01beab55f2c", "서고": "https://app.notion.com/p/4343f6aa67a481f0a4bbda8065f3f59e", "결과": "생성"}
+  ],
+  "전체수집건수": 182,
+  "메모": "12건 전건 2단계 생성(중복 0) · Codex 0.177.1·0.176.1 은 릴리스 노트에 변경 내용 없음(Full Changelog 링크만) · Reddit 6개 출처 429/404 로 수집 실패"
+}
