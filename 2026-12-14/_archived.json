@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-14",
+  "브리핑페이지": "https://app.notion.com/p/4363f6aa67a48177a8d7d32025186104",
+  "정식아카이빙": [
+    {"id": "rust-blender-mcp-68eaf2d5", "source_library": "https://app.notion.com/p/4363f6aa67a4817f9602d2e2f12db0db", "서고": "https://app.notion.com/p/4363f6aa67a4815599d0f74ed3c566c5", "결과": "생성"},
+    {"id": "open-factory-spec-42fdbdb8", "source_library": "https://app.notion.com/p/4363f6aa67a481a18c62ffca8500263b", "서고": "https://app.notion.com/p/4363f6aa67a4811282a0ede9c16ba4b2", "결과": "생성"},
+    {"id": "llm-output-vs-human-text-fca28a21", "source_library": "https://app.notion.com/p/4363f6aa67a48142830bdcc1ae73c8c0", "서고": "https://app.notion.com/p/4363f6aa67a4814287cbc03bc7c9df86", "결과": "생성"},
+    {"id": "report-young-viewers-are-rapidly-losing-aa1b61e8", "source_library": "https://app.notion.com/p/4363f6aa67a4819ab923ff84454e9324", "서고": "https://app.notion.com/p/4363f6aa67a481e383d2eb533e0745ec", "결과": "생성"},
+    {"id": "ai-agent-cracks-hdcp-2x-hdmi-encryption-ed455fa4", "source_library": "https://app.notion.com/p/4363f6aa67a481d6a3f7de4cad4af64e", "서고": "https://app.notion.com/p/4363f6aa67a48194ace4e8fb227dadd0", "결과": "생성"},
+    {"id": "shot-scraper-video-dcc27e5e", "source_library": "https://app.notion.com/p/4363f6aa67a481bf85a7f006b3688816", "서고": "https://app.notion.com/p/4363f6aa67a4818b82b8c714daf88132", "결과": "생성"},
+    {"id": "astra-is-a-beast-ee9a46c1", "source_library": "https://app.notion.com/p/4353f6aa67a481a1b023fe3631fa73cb", "서고": "https://app.notion.com/p/4353f6aa67a481528574ff655a8f3f92", "결과": "중복 — 건너뜀"},
+    {"id": "3n4lhao6ikk2z-fd148a25", "source_library": "https://app.notion.com/p/4363f6aa67a481c58b13e56f4cbe11f3", "서고": "https://app.notion.com/p/4363f6aa67a4818ca9e8e0391cceaac8", "결과": "생성"},
+    {"id": "3n4lprwibis2c-4f6e0bfe", "source_library": "https://app.notion.com/p/4363f6aa67a481a5a40fe34f7b5265f8", "서고": "https://app.notion.com/p/4363f6aa67a481e3a181fcf245ae60c0", "결과": "생성"},
+    {"id": "claude-users-biggest-request-is-ai-safet-009ee34a", "source_library": "https://app.notion.com/p/4353f6aa67a48169b4d3c8b15d20dd00", "서고": "https://app.notion.com/p/4353f6aa67a481be8e97e66f15458ae3", "결과": "중복 — 건너뜀"},
+    {"id": "3n4j5tgtygc2y-0d944d19", "source_library": "https://app.notion.com/p/4363f6aa67a481b693b0c9ef2256cb6d", "서고": "https://app.notion.com/p/4363f6aa67a4819b9097ecbd715168b5", "결과": "생성"},
+    {"id": "sign-in-with-bluesky-945658d8", "source_library": "https://app.notion.com/p/4353f6aa67a481a8b401eb400739f42d", "서고": "https://app.notion.com/p/4353f6aa67a48143a7f1fb5cac62eb8f", "결과": "중복 — 건너뜀"}
+  ],
+  "전체수집건수": 104,
+  "메모": "오늘 07:30 실행이 2단계 9쌍을 만든 뒤 브리핑·_archived.json 없이 멈춰 있었음. 재수집 후보 12건 중 3건은 그 실행분과 URL 중복이라 건너뛰고 9건 신규 생성, 브리핑 행 신규 생성(정식정리 18 = 아침 9 + 이번 9). open-factory-spec·llm-output은 수집본이 약 14KB에서 잘렸고 shot-scraper-video는 링크 글 껍데기만 잡혀 '일부 확인'. GitHub 페이지 원문은 상단 메뉴·바닥글과 빈 줄만 걷어내고 본문은 그대로 옮김."
+}
