@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-16",
+  "브리핑페이지": "https://www.notion.so/4373f6aa67a48186a897c6936a30c519",
+  "정식아카이빙": [
+    {"id": "v2-1-348-31c5a99a", "source_library": "https://www.notion.so/4373f6aa67a48118995dc2f0c7496b0a", "서고": "https://www.notion.so/4373f6aa67a481c6b32eff9b5ca54d46", "결과": "생성"},
+    {"id": "freefall-b3e2e463", "source_library": "https://www.notion.so/4373f6aa67a481c5ae85f021cfa7738b", "서고": "https://www.notion.so/4373f6aa67a481a5b17be80afbbc98e3", "결과": "생성"},
+    {"id": "6825453-chatgpt-release-notes-cb6abc3b", "source_library": "https://www.notion.so/4373f6aa67a4814d985df756434bbe09", "서고": "https://www.notion.so/4373f6aa67a481d883faebf9866340aa", "결과": "생성"},
+    {"id": "2132933588140392879-ff9e12dc", "source_library": "https://www.notion.so/4373f6aa67a4813b85c5f1b7c5d9dff7", "서고": "https://www.notion.so/4373f6aa67a481d796d7dc3a970d887c", "결과": "생성"},
+    {"id": "2132907661876142081-9be863c1", "source_library": "https://www.notion.so/4373f6aa67a481f7883bee638a2bf5c5", "서고": "https://www.notion.so/4373f6aa67a4810b9ff2fd3191b1bbfe", "결과": "생성"},
+    {"id": "2132898781733761348-a88e1b66", "source_library": "https://www.notion.so/4373f6aa67a481658776c0feb13d15a1", "서고": "https://www.notion.so/4373f6aa67a481ed9629f4877c0a4021", "결과": "생성"},
+    {"id": "meesho-code-review-codex-b998739a", "source_library": "https://www.notion.so/4373f6aa67a48184952ceb91e442463e", "서고": "https://www.notion.so/4373f6aa67a481cf9bfbee7f0674501f", "결과": "생성"},
+    {"id": "enterprise-ai-in-2027-6276ecf0", "source_library": "https://www.notion.so/4373f6aa67a48178ab45c9413f0cc099", "서고": "https://www.notion.so/4373f6aa67a481a89dd7effe2ce14927", "결과": "생성"},
+    {"id": "nu-mcp-nubank-com-br-lang-en-64509c1f", "source_library": "https://www.notion.so/4373f6aa67a481c3ad43e35371cd52bc", "서고": "https://www.notion.so/4373f6aa67a481268a86d2d6f5f3931c", "결과": "생성"},
+    {"id": "the-judgement-bubble-3234257a", "source_library": "https://www.notion.so/4373f6aa67a48144946ee613106aa168", "서고": "https://www.notion.so/4373f6aa67a48185936feba60e0f3384", "결과": "생성"},
+    {"id": "lyria-4-evolving-music-generation-into-c-ae32fbd7", "source_library": "https://www.notion.so/4373f6aa67a48112bbcfc55afa65aa58", "서고": "https://www.notion.so/4373f6aa67a481d48fb8d42f9f2a24b6", "결과": "생성"},
+    {"id": "3n4q3cz5l4c2d-378e9f27", "source_library": "https://www.notion.so/4373f6aa67a481b5b3dbedea2a9617f3", "서고": "https://www.notion.so/4373f6aa67a4819e89f5e0a21009e18d", "결과": "생성"}
+  ],
+  "전체수집건수": 183,
+  "메모": "후보 12건 전부 신규(중복 0) 2단계 생성. 수집기 14KB 한도로 원문이 잘린 5건(v2.1.348·freefall·ChatGPT 릴리스노트·judgement bubble·Anthropic 연구 트윗)은 접근상태 '일부 확인'으로 표기. 브리핑은 33개 출처 183건 전부 수록."
+}
