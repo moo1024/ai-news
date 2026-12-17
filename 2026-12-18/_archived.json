@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-18",
+  "브리핑페이지": "https://app.notion.com/p/4393f6aa67a48184a205c2b4b4f516c3",
+  "정식아카이빙": [
+    {"id": "v2-1-352-320a6dba", "source_library": "https://app.notion.com/p/4393f6aa67a481ebab48fb02b7017551", "서고": "https://app.notion.com/p/4393f6aa67a481b0b75ae05acb524168", "결과": "생성"},
+    {"id": "2133672576673026071-e163f1fd", "source_library": "https://app.notion.com/p/4393f6aa67a481969438d37bf1acf3d8", "서고": "https://app.notion.com/p/4393f6aa67a4817fb22ef56de6258278", "결과": "생성"},
+    {"id": "conjectures-50a40c75", "source_library": "https://app.notion.com/p/4393f6aa67a48179b49adbf38bb80acb", "서고": "https://app.notion.com/p/4393f6aa67a481abb89ce029f10b9183", "결과": "생성"},
+    {"id": "2133608262620561906-3caabd5d", "source_library": "https://app.notion.com/p/4393f6aa67a4813ca532c3702cc9d6af", "서고": "https://app.notion.com/p/4393f6aa67a48196b782d026a8d16e71", "결과": "생성"},
+    {"id": "2133668566084002058-90f3412f", "source_library": "https://app.notion.com/p/4393f6aa67a48195a332fa7acbd4cf77", "서고": "https://app.notion.com/p/4393f6aa67a48141bc4ddc2877c94c45", "결과": "생성"},
+    {"id": "perfectted-3bf7f4bc", "source_library": "https://app.notion.com/p/4393f6aa67a4812da194c74b3ef79200", "서고": "https://app.notion.com/p/4393f6aa67a481e29180c8b93849b22c", "결과": "생성"},
+    {"id": "item-id-50936177-2dca75d0", "source_library": "https://app.notion.com/p/4393f6aa67a481288ff3eb5fd9a909a5", "서고": "https://app.notion.com/p/4393f6aa67a481129809c74bdcbc7253", "결과": "생성"},
+    {"id": "google-suspended-our-gcp-project-773bfe33", "source_library": "https://app.notion.com/p/4393f6aa67a481778420daa7ad19dadb", "서고": "https://app.notion.com/p/4393f6aa67a48146a9ecd3774be66527", "결과": "생성"},
+    {"id": "mistral-5-329aa057", "source_library": "https://app.notion.com/p/4393f6aa67a481789c72c267af7ebc18", "서고": "https://app.notion.com/p/4393f6aa67a481bba8d9c919720a65cb", "결과": "생성"},
+    {"id": "1leak-1password-autofill-leak-85000041", "source_library": "https://app.notion.com/p/4393f6aa67a481db9da3c1a3d3c35ff5", "서고": "https://app.notion.com/p/4393f6aa67a4812298f2f35d086b80df", "결과": "생성"},
+    {"id": "datasette-paper-006edd35", "source_library": "https://app.notion.com/p/4393f6aa67a48165aa12ecaa523b1990", "서고": "https://app.notion.com/p/4393f6aa67a481dabb57c69e8131a6d8", "결과": "생성"},
+    {"id": "deutsche-telekom-iaw-bab42aca", "source_library": "https://app.notion.com/p/4393f6aa67a4814cb77eee4e842c68ed", "서고": "https://app.notion.com/p/4393f6aa67a481af8d8fda4aa890517e", "결과": "생성"}
+  ],
+  "전체수집건수": 184,
+  "메모": "후보 12건 전부 2단계 생성(중복 0, 원본자료 릴레이션 12/12). 원문 파일이 중간에 끊긴 5건(v2.1.352·OpenAI 공익 보고서 X·Claude Conjectures·HN 결제 메일·Mistral 5)은 접근상태 '일부 확인'. HN 본문의 인라인 이미지 표기는 노션 검증 오류로 이스케이프 처리. Mistral·1Password·Datasette 원문은 공백만 있는 줄만 접고 글자는 그대로. 브리핑은 184건 전체 수록. Reddit 수집은 429/404로 실패."
+}
