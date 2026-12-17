@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-17",
+  "브리핑페이지": "https://app.notion.com/p/4393f6aa67a481ecb8ead2ee8957c523",
+  "정식아카이빙": [
+    {"id": "pixelcore-754dcd05", "source_library": "https://app.notion.com/p/4393f6aa67a481999b7cc843d6ad5d0f", "서고": "https://app.notion.com/p/4393f6aa67a481f0be81d617546b26ad", "결과": "생성"},
+    {"id": "popost-caeaeb45", "source_library": "https://app.notion.com/p/4393f6aa67a481819a5ad6511ffaf7d8", "서고": "https://app.notion.com/p/4393f6aa67a481d08a21d0c384442508", "결과": "생성"},
+    {"id": "v2-1-351-c4b45c59", "source_library": "https://app.notion.com/p/4393f6aa67a4810e8937de30b82447da", "서고": "https://app.notion.com/p/4393f6aa67a481a49145f62f9af02d58", "결과": "생성"},
+    {"id": "explainer-video-179391c3", "source_library": "https://app.notion.com/p/4393f6aa67a481e0a5ecc09fc250a17b", "서고": "https://app.notion.com/p/4393f6aa67a481fa9336ced57e27906e", "결과": "생성"},
+    {"id": "v2-1-350-e8c08f62", "source_library": "https://app.notion.com/p/4393f6aa67a481e197e4e0aa5f4b6b74", "서고": "https://app.notion.com/p/4393f6aa67a481ce8af3e3b11a295186", "결과": "생성"},
+    {"id": "v2-1-349-217ac3a9", "source_library": "https://app.notion.com/p/4393f6aa67a481e9a353e0158d10e486", "서고": "https://app.notion.com/p/4393f6aa67a481198a48fc3d0a8a80bb", "결과": "생성"},
+    {"id": "item-id-50927814-ae943c8f", "source_library": "https://app.notion.com/p/4393f6aa67a48159b285e44457dd9c01", "서고": "https://app.notion.com/p/4393f6aa67a4813e80b3f442b86d5af9", "결과": "생성"},
+    {"id": "2133231054593167371-50f1358b", "source_library": "https://app.notion.com/p/4393f6aa67a481eebe64e4b21c356ed1", "서고": "https://app.notion.com/p/4393f6aa67a48148831deacd0a63fab8", "결과": "생성"},
+    {"id": "2133219165183918547-9a6fd3f8", "source_library": "https://app.notion.com/p/4393f6aa67a481119832e54085febb99", "서고": "https://app.notion.com/p/4393f6aa67a481038973e9c2743a3402", "결과": "생성"},
+    {"id": "2133291643482599751-44b2ee1b", "source_library": "https://app.notion.com/p/4393f6aa67a4815ca47edb96a8989b59", "서고": "https://app.notion.com/p/4393f6aa67a481949192ed6ba35e8961", "결과": "생성"},
+    {"id": "index-html-c2d84007", "source_library": "https://app.notion.com/p/4393f6aa67a481f1acd1cc06e1fdb825", "서고": "https://app.notion.com/p/4393f6aa67a481ca89b0c0de091c6170", "결과": "생성"},
+    {"id": "gemini-titanium-frontier-cyber-defense-6d1aade1", "source_library": "https://app.notion.com/p/4393f6aa67a481a0bd00ebd23c99f1d0", "서고": "https://app.notion.com/p/4393f6aa67a48104bf5ed09530e6d75b", "결과": "생성"}
+  ],
+  "전체수집건수": 199,
+  "메모": "후보 12건 전부 2단계 생성(중복 0, 원본자료 릴레이션 12/12 확인). 원문 파일이 중간에 끊긴 6건(popost·explainer-video·v2.1.349·HN·MIT·Gemini Titanium 블로그)은 접근상태 '일부 확인'. Reddit 수집은 429/404로 실패."
+}
