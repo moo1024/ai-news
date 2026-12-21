@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-20",
+  "브리핑페이지": "https://app.notion.com/p/43d3f6aa67a481cfab90f825ec8a32f9",
+  "정식아카이빙": [
+    {"id": "robotic-293a93e6", "source_library": "https://app.notion.com/p/43d3f6aa67a481af929be4c97f4cc42c", "서고": "https://app.notion.com/p/43d3f6aa67a481bf8678ece480148988", "결과": "생성"},
+    {"id": "goodbye-anthropic-35e85e64", "source_library": "https://app.notion.com/p/43d3f6aa67a481e2a51dcd0fb362f3e6", "서고": "https://app.notion.com/p/43d3f6aa67a48123aabfc6038e3b3817", "결과": "생성"},
+    {"id": "gemini-chat-titles-a0e91482", "source_library": "https://app.notion.com/p/43d3f6aa67a4819db54edf16f60bf86a", "서고": "https://app.notion.com/p/43d3f6aa67a481c5a521c0c72c540826", "결과": "생성"},
+    {"id": "2134053666172940345-5a18e5f5", "source_library": "https://app.notion.com/p/43d3f6aa67a481e385a2ff65771bc9c5", "서고": "https://app.notion.com/p/43d3f6aa67a481d6b07df258e0709e26", "결과": "생성"},
+    {"id": "bun-javascript-aot-compiler-297e76e5", "source_library": "https://app.notion.com/p/43d3f6aa67a481548a71ef7289cce980", "서고": "https://app.notion.com/p/43d3f6aa67a4819bb237ffc533889bdc", "결과": "생성"},
+    {"id": "2133985631860846733-6b09c770", "source_library": "https://app.notion.com/p/43d3f6aa67a4810eac78fffef988a996", "서고": "https://app.notion.com/p/43d3f6aa67a481339749f95f265f4476", "결과": "생성"},
+    {"id": "2133963958016999919-c6ff7023", "source_library": "https://app.notion.com/p/43d3f6aa67a48166a809d0fcffd4f346", "서고": "https://app.notion.com/p/43d3f6aa67a4813cac13f78facead41c", "결과": "생성"},
+    {"id": "3n54llb4hck2q-14adc611", "source_library": "https://app.notion.com/p/43d3f6aa67a4812c9c57ed6422c5e3bf", "서고": "https://app.notion.com/p/43d3f6aa67a481998da8e3bcc67b9b96", "결과": "생성"},
+    {"id": "human-oversight-of-ai-research-7937d54a", "source_library": "https://app.notion.com/p/43d3f6aa67a4819b8506d989270d028c", "서고": "https://app.notion.com/p/43d3f6aa67a481f9bfcbf1aec09a0bd2", "결과": "생성"},
+    {"id": "2134318279757865235-417ea60b", "source_library": "https://app.notion.com/p/43d3f6aa67a4814dbb04f7b90598077f", "서고": "https://app.notion.com/p/43d3f6aa67a481df971ecc681905fd33", "결과": "생성"},
+    {"id": "abundance-wealth-counselors-82e2ef08", "source_library": "https://app.notion.com/p/43d3f6aa67a4813b957ff195a71abd40", "서고": "https://app.notion.com/p/43d3f6aa67a481a781c1e09e430fdf1a", "결과": "생성"},
+    {"id": "2026-google-year-in-review-6bce76f2", "source_library": "https://app.notion.com/p/43d3f6aa67a4810db626fc3916c990cf", "서고": "https://app.notion.com/p/43d3f6aa67a481fc8bb4cfc281a7fbff", "결과": "생성"}
+  ],
+  "전체수집건수": 135,
+  "메모": "12건 전부 신규 생성(중복 없음). 수집기 표기와 달리 접근상태를 '일부 확인'으로 낮춘 4건: bun-javascript-aot-compiler(본문 없이 쿠키 동의창만 수집), 2026-google-year-in-review(본문 중간 절단), robotic(README 'Removed'), 2134053666172940345(트윗 문장 중간 절단). 원문 정본은 수집 파일 그대로 옮겼고 robotic·Bun·Strata 3건은 마크다운 충돌을 피하려 코드 블록으로 감쌌으며, goodbye-anthropic의 이미지 링크는 단독 이미지 블록으로 바꿨고, Strata 원문의 이메일은 [마스킹] 처리했다. 브리핑 행은 135건 전부 수록, 출처수 25."
+}
