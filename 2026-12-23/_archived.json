@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-23",
+  "브리핑페이지": "https://app.notion.com/p/43e3f6aa67a4818992fdccea620624a9",
+  "정식아카이빙": [
+    {"id": "sculta-e327d0bf", "source_library": "https://app.notion.com/p/42f3f6aa67a4810aa24edee887db2f5a", "서고": "https://app.notion.com/p/42f3f6aa67a481adae95e68978d479a5", "결과": "중복 — 건너뜀"},
+    {"id": "Game-Anything-a8957376", "source_library": "https://app.notion.com/p/42f3f6aa67a48148bbbfd219833a1036", "서고": "https://app.notion.com/p/42f3f6aa67a4812fa851f3ae4f613200", "결과": "중복 — 건너뜀"},
+    {"id": "v2-1-356-7d1b345b", "source_library": "https://app.notion.com/p/43e3f6aa67a48101923bd5561a5ee165", "서고": "https://app.notion.com/p/43e3f6aa67a48136b88df5649ce324b7", "결과": "생성"},
+    {"id": "bob-4b60ae4d", "source_library": "https://app.notion.com/p/43e3f6aa67a48178ab1fdc9a40123f10", "서고": "https://app.notion.com/p/43e3f6aa67a481019a40d9705ea5e34d", "결과": "생성"},
+    {"id": "item-id-51002896-4df21df8", "source_library": "https://app.notion.com/p/43e3f6aa67a48114acc9f13508bd7076", "서고": "https://app.notion.com/p/43e3f6aa67a481cda3f8dcba241d641c", "결과": "생성"},
+    {"id": "2135496302599553261-4df0156b", "source_library": "https://app.notion.com/p/43e3f6aa67a48131bc00e1bae2962186", "서고": "https://app.notion.com/p/43e3f6aa67a481b38526f08553378e13", "결과": "생성"},
+    {"id": "2135433803820892562-404017cc", "source_library": "https://app.notion.com/p/43e3f6aa67a48175ad49c0c384a085bd", "서고": "https://app.notion.com/p/43e3f6aa67a481b78184d22da7280256", "결과": "생성"},
+    {"id": "2135163825662177436-b2ff5fdb", "source_library": "https://app.notion.com/p/43e3f6aa67a481c29d77cd06a2d687b8", "서고": "https://app.notion.com/p/43e3f6aa67a48150a808f4ef5c3639ec", "결과": "생성"},
+    {"id": "01MAE52ZVHW781P059B8JC3B27-6a204b9f", "source_library": "https://app.notion.com/p/43e3f6aa67a4814b8d9bcd41b1131a29", "서고": "https://app.notion.com/p/43e3f6aa67a481858761c759a5e315f6", "결과": "생성"},
+    {"id": "claude-5-6-7f261ffd", "source_library": "https://app.notion.com/p/43e3f6aa67a4817a872ac9b5b4ef2333", "서고": "https://app.notion.com/p/43e3f6aa67a4815d8d4ffb7a66153d89", "결과": "생성"},
+    {"id": "mistral-discovery-89ef39eb", "source_library": "https://app.notion.com/p/43e3f6aa67a48130ae54fd657a5ad6bf", "서고": "https://app.notion.com/p/43e3f6aa67a48101a6fcc3438b324c4e", "결과": "생성"},
+    {"id": "chatgpt-financial-services-updates-aeb6ccc7", "source_library": "https://app.notion.com/p/43e3f6aa67a481358256fb98affe43c0", "서고": "https://app.notion.com/p/43e3f6aa67a481679e1aef866aa226a8", "결과": "생성"}
+  ],
+  "전체수집건수": 177,
+  "메모": "신규 10건, 중복 2건(sculta·Game-Anything은 12-08 정리본에 '2026-12-23 갱신' 절 추가). bob·HN Ask·Mistral 원문은 중간에서 잘림, X 3건은 짧은 게시물, comentr는 댓글만 수집 — 접근상태 '일부 확인'. 본문의 사이트 메뉴·푸터·빈 줄·이미지·배지·HN 투표 링크는 생략. 구글뉴스 항목은 URL 없이 제목·매체만 표기. 수집 단계에서 Reddit 6곳과 코딩에이전트(HN) RSS 실패."
+}
