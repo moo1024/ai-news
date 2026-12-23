@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-24",
+  "브리핑페이지": "https://app.notion.com/p/43f3f6aa67a48192b2ebcfbb290d2a9a",
+  "정식아카이빙": [
+    {"id": "omega-d8ce408c", "source_library": "https://app.notion.com/p/43f3f6aa67a48148a6dfeb0053b5082a", "서고": "https://app.notion.com/p/43f3f6aa67a481fe9bb8e63ee95a9c5a", "결과": "생성"},
+    {"id": "v2-1-357-521a7ef8", "source_library": "https://app.notion.com/p/43f3f6aa67a481e99289f070d44661f9", "서고": "https://app.notion.com/p/43f3f6aa67a481f09c1eda92f58876aa", "결과": "생성"},
+    {"id": "item-id-51019938-1dbe473a", "source_library": "https://app.notion.com/p/43f3f6aa67a4816b9da4e6b8e873514e", "서고": "https://app.notion.com/p/43f3f6aa67a4811cafdfe3c7c0d75f2a", "결과": "생성"},
+    {"id": "item-id-51010557-7b480c91", "source_library": "https://app.notion.com/p/43f3f6aa67a4816e97fde1cd59d8c8e4", "서고": "https://app.notion.com/p/43f3f6aa67a48171aed2f65561b7239c", "결과": "생성"},
+    {"id": "Anthropic-announces-Claude-5-6-kills-gua-a1fa4feb", "source_library": "https://app.notion.com/p/43f3f6aa67a48145a7bff3b61df6c6b0", "서고": "https://app.notion.com/p/43f3f6aa67a48112aff0e36fdd4d23a2", "결과": "생성"},
+    {"id": "2135847190467641383-cb182958", "source_library": "https://app.notion.com/p/43f3f6aa67a481c498eef605fef7d6ba", "서고": "https://app.notion.com/p/43f3f6aa67a481f9afdff43bf9e237bb", "결과": "생성"},
+    {"id": "2135793133971792120-d76f85b2", "source_library": "https://app.notion.com/p/43f3f6aa67a481f8bf17d9e566e92686", "서고": "https://app.notion.com/p/43f3f6aa67a481208fc1f56450b923d3", "결과": "생성"},
+    {"id": "2135793171737215448-9516e0ac", "source_library": "https://app.notion.com/p/43f3f6aa67a481889086e6bf3cf6e876", "서고": "https://app.notion.com/p/43f3f6aa67a4816e94d1e4625a58b84b", "결과": "생성"},
+    {"id": "v2-1-355-27b1f68b", "source_library": "https://app.notion.com/p/43f3f6aa67a481c28d40fd7fca540c9f", "서고": "https://app.notion.com/p/43f3f6aa67a481b9b0dbce94b263de94", "결과": "생성"},
+    {"id": "item-id-51020354-accfebce", "source_library": "https://app.notion.com/p/43f3f6aa67a481678ec5dce233d71b8d", "서고": "https://app.notion.com/p/43f3f6aa67a4818c9070f5366797fc86", "결과": "생성"},
+    {"id": "hn-lab-sentiment-2e81f23f", "source_library": "https://app.notion.com/p/43f3f6aa67a48133b6fee9d72c692b6e", "서고": "https://app.notion.com/p/43f3f6aa67a481b0aa17ecc04db01d29", "결과": "생성"},
+    {"id": "rust-v0-180-0-6521b4b1", "source_library": "https://app.notion.com/p/43f3f6aa67a4819dbc12fefbc7629d38", "서고": "https://app.notion.com/p/43f3f6aa67a48114a27cdc2d1b47f8e3", "결과": "생성"}
+  ],
+  "전체수집건수": 169,
+  "메모": "12건 신규 생성·중복 0. omega·Codex·HN 3건·감성 추적 원문은 수집 단계에서 잘려, X 3건은 링크 내용 미수집으로 '일부 확인' 표시. 원문 본문의 사이트 메뉴·푸터·이미지·투표 링크·빈 줄은 생략, 긴 본문은 읽은 파일을 옮겨 적은 것으로 글자 단위 기계 대조는 안 함. 구글뉴스 항목은 URL 없이 제목·매체로 기재. 레딧 6개 소스 수집 실패(HTTP 429·404)."
+}
