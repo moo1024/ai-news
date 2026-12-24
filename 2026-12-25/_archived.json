@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-25",
+  "브리핑페이지": "https://app.notion.com/p/4403f6aa67a481fbaa75d942f1ec9dff",
+  "정식아카이빙": [
+    {"id": "70477-b3781611", "source_library": "https://app.notion.com/p/4403f6aa67a481f58f80f6f775b1e694", "서고": "https://app.notion.com/p/4403f6aa67a4813cbe04e87fa7244752", "결과": "생성"},
+    {"id": "f-ck-data-brokers-91b0d573", "source_library": "https://app.notion.com/p/4323f6aa67a4813eb5d8d1b708720fa0", "서고": "https://app.notion.com/p/4323f6aa67a481bd9034e2edfac3fdd8", "결과": "중복 — 건너뜀"},
+    {"id": "did-openai-just-ban-codex-from-composing-8d4483d5", "source_library": "https://app.notion.com/p/4403f6aa67a481c387bdd4c6100ef09f", "서고": "https://app.notion.com/p/4403f6aa67a481f6b745fe6b060e649f", "결과": "생성"},
+    {"id": "Visualize-2626e3e1", "source_library": "https://app.notion.com/p/4403f6aa67a48131934df893728d9bd3", "서고": "https://app.notion.com/p/4403f6aa67a481e49eefc51bf1eb14b7", "결과": "생성"},
+    {"id": "v2-1-358-e66e91e6", "source_library": "https://app.notion.com/p/4403f6aa67a481b8a432e4634c0b7665", "서고": "https://app.notion.com/p/4403f6aa67a481519d9ff33ccefc2587", "결과": "생성"},
+    {"id": "item-id-51039208-d2d3b712", "source_library": "https://app.notion.com/p/4403f6aa67a481c98dd0ffd7c6fb90dd", "서고": "https://app.notion.com/p/4403f6aa67a4815abcf5efb5fe91e727", "결과": "생성"},
+    {"id": "2136144985380864079-7dd369ea", "source_library": "https://app.notion.com/p/4403f6aa67a4812dbea1ea793dc20843", "서고": "https://app.notion.com/p/4403f6aa67a48124abd0f53e9a2b2b55", "결과": "생성"},
+    {"id": "jensen-huang-says-nvidia-will-now-be-a-f-d259095b", "source_library": "https://app.notion.com/p/4403f6aa67a481439f93db344a10b4ba", "서고": "https://app.notion.com/p/4403f6aa67a4815eb7d8cd886ef9559a", "결과": "생성"},
+    {"id": "CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBO-86b6ede8", "source_library": "", "서고": "", "결과": "실패: 원문·제목 미확보 (수집 파일이 503 차단 안내뿐, 제목은 '- Anthropic'. 재수집 시도는 WebFetch 권한 없음)"},
+    {"id": "open-source-ai-backers-are-organizing-fo-debce992", "source_library": "https://app.notion.com/p/4403f6aa67a481f8b312e5e7837c151e", "서고": "https://app.notion.com/p/4403f6aa67a481c68300e02b98b895a5", "결과": "생성"},
+    {"id": "7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9-cd8a3e58", "source_library": "https://app.notion.com/p/4403f6aa67a481a687e4e7a31af4ed96", "서고": "https://app.notion.com/p/4403f6aa67a481338cc0edccf57b067d", "결과": "생성"},
+    {"id": "3n5gp5tjkws26-3c7ab4da", "source_library": "https://app.notion.com/p/4403f6aa67a481b9a2accc1911e95ebb", "서고": "https://app.notion.com/p/4403f6aa67a4813e837dc03c1c38d0d7", "결과": "생성"}
+  ],
+  "전체수집건수": 147,
+  "메모": "신규 10건, 중복 1건(f-ck_data_brokers, 12-10 정리분), 실패 1건(Anthropic 구글뉴스). 본문 미확보: Claude PDF(바이너리)·Reddit(403)는 그 사실을 적고 '일부 확인'. 70477·Visualize·HN Ask는 수집 단계에서 잘림, 사이트 메뉴·푸터·이미지·배지는 생략, 옮겨 적은 본문은 글자 단위 기계 대조 안 함. 브리핑의 구글뉴스 항목은 URL 없이 제목·매체만 표기. 레딧 6개 소스 수집 실패(HTTP 429·404)."
+}
