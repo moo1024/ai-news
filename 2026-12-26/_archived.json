@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-26",
+  "브리핑페이지": "https://app.notion.com/p/4413f6aa67a48142a668c678b0543c8b",
+  "정식아카이빙": [
+    {"id": "skills-b4c254a7", "source_library": "https://app.notion.com/p/4323f6aa67a481d59c53cc0c5db8e771", "서고": "https://app.notion.com/p/4323f6aa67a4812bab0ad2202145495e", "결과": "중복 — 건너뜀"},
+    {"id": "nanolize-092c9d19", "source_library": "https://app.notion.com/p/4413f6aa67a4810fa11cc0b8140d1a8c", "서고": "https://app.notion.com/p/4413f6aa67a4810cb367e443081d519c", "결과": "생성"},
+    {"id": "item-id-51050528-4f2ac1f0", "source_library": "https://app.notion.com/p/4413f6aa67a481829015ebe2552a60a9", "서고": "https://app.notion.com/p/4413f6aa67a481a78c2dd7a7c39d7cb3", "결과": "생성"},
+    {"id": "grugbrain-dev-576d7318", "source_library": "https://app.notion.com/p/4413f6aa67a481e3a7d5dbdee5feb3f6", "서고": "https://app.notion.com/p/4413f6aa67a481679b9eeb4020689df3", "결과": "생성"},
+    {"id": "docs-inference-coop-bb1b0b52", "source_library": "https://app.notion.com/p/4413f6aa67a481d387cfc49d6ed12334", "서고": "https://app.notion.com/p/4413f6aa67a48160b6bfd34e63025273", "결과": "생성"},
+    {"id": "CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkz-5f546664", "source_library": "https://app.notion.com/p/4413f6aa67a481d09cfecc5b9a0fb763", "서고": "https://app.notion.com/p/4413f6aa67a481019ac9e82a8a8974c0", "결과": "생성"},
+    {"id": "airdrop-a2c3e55d", "source_library": "https://app.notion.com/p/4413f6aa67a481e581d3fff84d11875a", "서고": "https://app.notion.com/p/4413f6aa67a4810ba4a1d27fd5af5b36", "결과": "생성"},
+    {"id": "building-datasette-plugins-ed839230", "source_library": "https://app.notion.com/p/4413f6aa67a4813ea5efcd03da70e87b", "서고": "https://app.notion.com/p/4413f6aa67a481d08fa6e8a811e1cfb2", "결과": "생성"},
+    {"id": "pelican-brass-band-e0030dd6", "source_library": "https://app.notion.com/p/4413f6aa67a4817299f6f53fa0ef5d69", "서고": "https://app.notion.com/p/4413f6aa67a4815f8d84f611a1b98204", "결과": "생성"},
+    {"id": "3n5ix7jc7622i-bfc7caac", "source_library": "https://app.notion.com/p/4413f6aa67a48146abbefcc8fc3be848", "서고": "https://app.notion.com/p/4413f6aa67a4813fa114f110a682d8d0", "결과": "생성"},
+    {"id": "3n5dxmc2egs2x-56679019", "source_library": "https://app.notion.com/p/4413f6aa67a481ae91f8c9d2aa2b26be", "서고": "https://app.notion.com/p/4413f6aa67a481c78c0fc07c8b08b4cb", "결과": "생성"},
+    {"id": "rabbit-r1-rebirth-os3-software-update-6d367b67", "source_library": "https://app.notion.com/p/4413f6aa67a48185b2e7e29a70f92643", "서고": "https://app.notion.com/p/4413f6aa67a481dab571c160ce5378f9", "결과": "생성"}
+  ],
+  "전체수집건수": 122,
+  "메모": "신규 11건, 중복 1건(ibelick/skills, 12-10 정리분). nanolize·HN·Grug·AirDrop은 수집 파일이 중간에 잘려 '일부 확인', Anthropic 구글뉴스는 로그인 화면뿐(세션 값 마스킹). 사이트 메뉴·푸터·일부 이미지·배지는 생략, 옮겨 적은 본문은 글자 단위 기계 대조 안 함."
+}
