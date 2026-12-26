@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-27",
+  "브리핑페이지": "https://app.notion.com/p/4423f6aa67a4811aa5b3de73fb4328d8",
+  "정식아카이빙": [
+    {"id": "sleepytoken-71afd393", "source_library": "https://app.notion.com/p/4423f6aa67a481fda512edcdfea34daa", "서고": "https://app.notion.com/p/4423f6aa67a481789159ed4381dfa2ed", "결과": "생성"},
+    {"id": "opentv-fd14e5b0", "source_library": "https://app.notion.com/p/4423f6aa67a4810dba52e9116d28294a", "서고": "https://app.notion.com/p/4423f6aa67a481d0a2cacf7921a7bfa0", "결과": "생성"},
+    {"id": "blender-anything-83491f60", "source_library": "https://app.notion.com/p/4423f6aa67a4812ca078c9d9b74b3333", "서고": "https://app.notion.com/p/4423f6aa67a481959574eb6ca1437dc7", "결과": "생성"},
+    {"id": "how-google-builds-a-data-center-supply-c-9148e313", "source_library": "https://app.notion.com/p/4423f6aa67a481cfa1bdfeb7820b4922", "서고": "https://app.notion.com/p/4423f6aa67a481a1a20dd36706d97576", "결과": "생성"},
+    {"id": "laptop-open-models-eci-gap-a9af9ae6", "source_library": "https://app.notion.com/p/4423f6aa67a4815a9e80e2cdcbcbf0c5", "서고": "https://app.notion.com/p/4423f6aa67a48187b4a7c9dc88ff252a", "결과": "생성"},
+    {"id": "2135831753877016946-885238e4", "source_library": "https://app.notion.com/p/4423f6aa67a4811b9f42e3416075853b", "서고": "https://app.notion.com/p/4423f6aa67a481db9669d905dd4bc59a", "결과": "생성"},
+    {"id": "CBMikwFBVV95cUxPdmU3bC02ek5tZ0p3LVE0cFJB-60a7f213", "source_library": "https://app.notion.com/p/4423f6aa67a481529b65fdb45e31ea52", "서고": "https://app.notion.com/p/4423f6aa67a48190a73de314d3b3e1f4", "결과": "생성"},
+    {"id": "v2-10-0-c603d7d6", "source_library": "https://app.notion.com/p/4423f6aa67a481399745f0a939bce55d", "서고": "https://app.notion.com/p/4423f6aa67a4818fb1ffdd905adbed78", "결과": "생성"},
+    {"id": "3n5kgr2xnt226-679f90de", "source_library": "https://app.notion.com/p/4423f6aa67a481988ea4c77d75bdc77e", "서고": "https://app.notion.com/p/4423f6aa67a481c0a7feeb1e72d44309", "결과": "생성"},
+    {"id": "sholto-douglas-dd8a7e0f", "source_library": "https://app.notion.com/p/4423f6aa67a481169e6dc906b2fcd07a", "서고": "https://app.notion.com/p/4423f6aa67a48179827bd699b72b57ab", "결과": "생성"},
+    {"id": "datasette-sparklines-e1d75e37", "source_library": "https://app.notion.com/p/4423f6aa67a481d68591cf6cc904d657", "서고": "https://app.notion.com/p/4423f6aa67a4819dad03fe4dfbf574c6", "결과": "생성"},
+    {"id": "north-korean-crypto-hacks-are-reportedly-91b43cc4", "source_library": "https://app.notion.com/p/4423f6aa67a481e6958cc6557dd077d3", "서고": "https://app.notion.com/p/4423f6aa67a481a5a811e3f22e9e816d", "결과": "생성"}
+  ],
+  "전체수집건수": 100,
+  "메모": "신규 12건, 중복 0건. sleepytoken·OpenTV·Epoch는 수집 파일이 중간에 잘려 '일부 확인', X 게시물(조지아)은 로그인 화면뿐이라 '일부 확인'. 메뉴·푸터·배지·이미지는 생략. 옮겨 적은 본문과 브리핑의 긴 링크는 글자 단위 기계 대조 안 함(스크립트 실행 승인 불가)."
+}
