@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-28",
+  "브리핑페이지": "https://www.notion.so/4433f6aa67a4810ea518d27514ad01b5",
+  "정식아카이빙": [
+    {"id": "inference-optimisation-skill-a70cae4c", "source_library": "https://www.notion.so/4263f6aa67a48160967de60ec31fd39f", "서고": "https://www.notion.so/4263f6aa67a48107b858c451949029de", "결과": "중복 — 건너뜀"},
+    {"id": "superdesk-7a460b4f", "source_library": "https://www.notion.so/4433f6aa67a481ba9246f6f005b00cbd", "서고": "https://www.notion.so/4433f6aa67a481e0a5edee6d3bf82e56", "결과": "생성"},
+    {"id": "dedicated-cryptanalysis-safeguards-for-g-0f1ee0be", "source_library": "https://www.notion.so/4433f6aa67a481efab8bd22bf9a6da67", "서고": "https://www.notion.so/4433f6aa67a481149e76db1fd4a4291b", "결과": "생성"},
+    {"id": "58275-d7bbb515", "source_library": "https://www.notion.so/4433f6aa67a481a2b923f728f28ffba8", "서고": "https://www.notion.so/4433f6aa67a481caaa7cda7655b9ca61", "결과": "생성"},
+    {"id": "nvidia-euv-capacity-share-2439b5d5", "source_library": "https://www.notion.so/4433f6aa67a48106bbcefba82124c440", "서고": "https://www.notion.so/4433f6aa67a4814abc88e6857a61fd84", "결과": "생성"},
+    {"id": "endings-and-beginnings-865e9b7a", "source_library": "https://www.notion.so/4433f6aa67a4811da878d192ea9626dd", "서고": "https://www.notion.so/4433f6aa67a481d2aa17fa4ca80a3e18", "결과": "생성"},
+    {"id": "hn-51072289-577c5aa6", "source_library": "https://www.notion.so/4433f6aa67a4815faf25d953ff398b11", "서고": "https://www.notion.so/4433f6aa67a48148949dc16d2fbb7c0c", "결과": "생성"},
+    {"id": "2135813347052536029-27804df3", "source_library": "https://www.notion.so/4433f6aa67a4812e87e3e68ff063293c", "서고": "https://www.notion.so/4433f6aa67a48139b6e4cb65aac6aed7", "결과": "생성"},
+    {"id": "2135793096214683828-8556b335", "source_library": "https://www.notion.so/4433f6aa67a4813d8ad5cb35818c4e6c", "서고": "https://www.notion.so/4433f6aa67a481dea80fc36f5040505b", "결과": "생성"},
+    {"id": "3n5ni3zlyoc2a-b02fe906", "source_library": "https://www.notion.so/4433f6aa67a4812d9869df5bf2b42c43", "서고": "https://www.notion.so/4433f6aa67a481e89d5cf7114e676605", "결과": "생성"},
+    {"id": "goodfire-2-a7f60aba", "source_library": "https://www.notion.so/4433f6aa67a481c79477c1b7ab4e1e77", "서고": "https://www.notion.so/4433f6aa67a481d5aa01c8b0f41eff44", "결과": "생성"},
+    {"id": "3n5md2inbfs2s-2c91404a", "source_library": "https://www.notion.so/4433f6aa67a481d1b804f5ebc01dd06c", "서고": "https://www.notion.so/4433f6aa67a48110b021da650ec5a2c6", "결과": "생성"}
+  ],
+  "전체수집건수": 93,
+  "메모": "생성 11 · 중복 1(11-28 정리분). DeepMind 수집본에 기사 본문이 없어 일부 확인 처리하고 서고는 TechCrunch 보도 근거(원문 재수집은 WebFetch 권한 없음). Nvidia·superdesk·Goodfire 는 수집본이 잘렸거나 쇼노트만 있음. 정본에서 사이트 메뉴·빈 줄은 제외"
+}
