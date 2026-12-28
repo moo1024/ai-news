@@ -1,0 +1,20 @@
+{
+  "날짜": "2026-12-29",
+  "브리핑페이지": "https://www.notion.so/4443f6aa67a48109855ae59b1ca85e57",
+  "정식아카이빙": [
+    {"id": "2137249654743941211-b5ded364", "source_library": "https://www.notion.so/4443f6aa67a481478414cb2adbed53ae", "서고": "https://www.notion.so/4443f6aa67a48154b7b8dd1897142a3a", "결과": "생성"},
+    {"id": "2137276318526148657-5837efec", "source_library": "https://www.notion.so/4443f6aa67a4812dbcacda2295707f34", "서고": "https://www.notion.so/4443f6aa67a48173ab96c0cb68b74c16", "결과": "생성"},
+    {"id": "de-claude-net-026ab63c", "source_library": "https://www.notion.so/4443f6aa67a481c6a0cae43ff11f8c2f", "서고": "https://www.notion.so/4443f6aa67a481b6ad72ccd59dcd9a49", "결과": "생성"},
+    {"id": "CBMizgFBVV95cUxNdWRhdXRkRjgwN0M2cHh3aldF-0b65b65e", "source_library": "https://www.notion.so/4443f6aa67a481e8b40fe97acc9d2707", "서고": "https://www.notion.so/4443f6aa67a4818ebf15f252e9b8fdcf", "결과": "생성"},
+    {"id": "3n5qgtrz6dk2u-3f6aa41d", "source_library": "https://www.notion.so/4443f6aa67a481f3a049de4026de706c", "서고": "https://www.notion.so/4443f6aa67a4815ca7d5c5bc76a2bcf0", "결과": "생성"},
+    {"id": "new-years-resolutions-tips-2027-1710eb37", "source_library": "https://www.notion.so/4443f6aa67a48153a3f6f2845266e02d", "서고": "https://www.notion.so/4443f6aa67a4810d9f0fd0f955b8ba8f", "결과": "생성"},
+    {"id": "3n5ov3lltrk2m-86b593ea", "source_library": "https://www.notion.so/4443f6aa67a481e2ab4ff02ccb08e5ec", "서고": "https://www.notion.so/4443f6aa67a4816b98b1c688a960746d", "결과": "생성"},
+    {"id": "2136146048070357460-e5fc2ea8", "source_library": "https://www.notion.so/4443f6aa67a481939baff2b6bfbecdfc", "서고": "https://www.notion.so/4443f6aa67a481dfad70f1f8895fa7ed", "결과": "생성"},
+    {"id": "3n5ovqbzwnc2m-247ccf37", "source_library": "https://www.notion.so/4443f6aa67a481738715ca5a704bfbc3", "서고": "https://www.notion.so/4443f6aa67a481228882f5534cd10856", "결과": "생성"},
+    {"id": "ai-media-2026-fac814d7", "source_library": "https://www.notion.so/4443f6aa67a481069083ffc75026fc9c", "서고": "https://www.notion.so/4443f6aa67a4812694d4d48f197fd779", "결과": "생성"},
+    {"id": "what-is-mcp-0a3695af", "source_library": "https://www.notion.so/4443f6aa67a4814cb5b3f5c630745474", "서고": "https://www.notion.so/4443f6aa67a481ff8fbbc41857b7174b", "결과": "생성"},
+    {"id": "astryx-building-a-design-system-with-the-c3783fcb", "source_library": "https://www.notion.so/4443f6aa67a4819caebcd426fb1affe6", "서고": "https://www.notion.so/4443f6aa67a4810f89fdc96de44ee955", "결과": "생성"}
+  ],
+  "전체수집건수": 100,
+  "메모": "생성 12. 원문 미수집 3건(X 게시글 2건 로그인 화면, MakeUseOf 구글 503)과 잘린 3건(DeClaude·Google 블로그·MCP), 링크뿐인 DeepMind 답글 1건은 접근상태 일부 확인. 긴 정본은 사이트 메뉴·광고·빈 줄 제외"
+}
